@@ -2,7 +2,9 @@
 title: "Mỡ máu cao có phải uống thuốc suốt đời không?"
 description: "Mỡ máu cao không phải ai cũng cần uống thuốc suốt đời — việc tiếp tục, giảm hay ngừng thuốc phụ thuộc kết quả xét nghiệm lại, do bác sĩ quyết định."
 publishDate: 2026-10-17
+updatedDate: 2026-11-29
 keyword: "mỡ máu cao có phải uống thuốc suốt đời không"
+feature: theo-doi-lieu-trinh
 segment: "Người đang điều trị mỡ máu cao (rối loạn lipid máu), thấy chỉ số đã cải thiện và thắc mắc có cần uống thuốc mãi không"
 ctaTitle: "Giữ đúng lịch tái khám để bác sĩ đánh giá lại chỉ số"
 ctaDescription: "Thuốc ơi đọc ngày tái khám hoặc xét nghiệm ghi trên đơn và tự thêm vào lịch tuần, đồng thời theo dõi tỉ lệ liều đã uống trên tổng liều — để bạn có số liệu cụ thể mang theo khi gặp lại bác sĩ."
