@@ -44,7 +44,7 @@ Một điểm dễ gây nhầm lẫn: không phải thuốc hết hạn nào cũ
 
 ## Nên làm gì ngay khi phát hiện đã uống nhầm
 
-1. **Ngừng dùng tiếp phần thuốc hết hạn đó.** Nếu còn thuốc cùng loại nhưng chưa hết hạn, có thể dùng thuốc còn hạn cho liều sau; nếu không còn, đừng tự mua loại khác thay thế mà chưa hỏi qua dược sĩ hoặc bác sĩ, đặc biệt với thuốc đang điều trị bệnh nền.
+1. **Ngừng dùng tiếp phần thuốc hết hạn đó** — không lấy thêm từ cùng hộp, vỉ hoặc lọ đã hết hạn. Với liều tiếp theo, hỏi dược sĩ hoặc bác sĩ đang điều trị nên làm gì (dùng thuốc còn hạn cùng loại, hay cần hướng dẫn khác), đừng tự quyết định thay bằng loại thuốc khác, đặc biệt với thuốc đang điều trị bệnh nền.
 2. **Giữ lại vỉ, hộp hoặc nhãn thuốc** để biết chính xác tên thuốc và thời điểm hết hạn khi cần hỏi dược sĩ hoặc bác sĩ — tránh chỉ nói chung là "thuốc hết hạn" mà không nhớ loại nào.
 3. **Theo dõi cơ thể trong vài giờ tiếp theo**, đặc biệt nếu người uống nhầm là trẻ nhỏ, người lớn tuổi hoặc đang có bệnh nền.
 4. **Hỏi dược sĩ hoặc gọi lại bác sĩ đang điều trị** nếu thuốc đó dùng cho bệnh mạn tính, là kháng sinh, thuốc dạng tiêm/nhỏ, hoặc bạn không chắc mức độ rủi ro.
