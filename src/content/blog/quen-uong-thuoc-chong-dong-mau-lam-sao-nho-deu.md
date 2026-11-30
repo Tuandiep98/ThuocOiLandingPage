@@ -10,7 +10,7 @@ ctaDescription: "Nhập đơn thuốc chống đông một lần, Thuốc ơi nh
 faqs:
   - question: "Quên một liều thuốc chống đông máu thì có nên uống bù gấp đôi không?"
     answer: "Không. Các nguồn y khoa đều khuyên không tự uống gấp đôi liều để bù. Cách xử trí cụ thể (uống ngay khi nhớ ra hay bỏ qua chờ liều kế tiếp) khác nhau giữa các loại thuốc chống đông và từng người bệnh, nên cần hỏi đúng bác sĩ hoặc dược sĩ đang theo dõi điều trị, không áp dụng chung một quy tắc cho mọi loại."
-  - question: "Thuốc chống đông kháng vitamin K (như warfarin) và thuốc chống đông đường uống mới có cần xử lý quên liều giống nhau không?"
+  - question: "Thuốc chống đông kháng vitamin K và thuốc chống đông đường uống mới có cần xử lý quên liều giống nhau không?"
     answer: "Không. Hai nhóm này được theo dõi và xử trí khác nhau — nhóm kháng vitamin K cần xét nghiệm INR định kỳ để điều chỉnh, còn nhóm mới thường không cần xét nghiệm này. Vì vậy quy tắc xử lý khi quên liều cũng khác nhau theo loại thuốc đang dùng, không nên áp dụng kinh nghiệm của người khác cho thuốc của mình."
   - question: "Đang uống thuốc chống đông mà quên liều nhiều lần thì có nguy hiểm không?"
     answer: "Uống không đều có thể ảnh hưởng đến hiệu quả ngăn ngừa huyết khối của thuốc. Nếu nhận thấy mình thường xuyên quên liều, nên báo lại với bác sĩ đang điều trị để được tư vấn cách theo dõi phù hợp, thay vì tự đánh giá mức độ nguy hiểm."
