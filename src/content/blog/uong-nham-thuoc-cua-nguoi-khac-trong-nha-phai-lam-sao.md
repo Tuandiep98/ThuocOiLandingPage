@@ -2,8 +2,10 @@
 title: "Uống nhầm thuốc của người khác trong nhà: cần làm gì ngay lúc đó?"
 description: "Phát hiện uống nhầm thuốc của người khác trong nhà nên làm gì trước, không nên làm gì, và dấu hiệu nào cần gọi cấp cứu ngay — đặc biệt với trẻ nhỏ và người già."
 publishDate: 2026-10-19
+updatedDate: 2026-12-01
 keyword: "uống nhầm thuốc của người khác trong nhà phải làm sao"
 segment: "Xử trí ngay khi phát hiện uống nhầm thuốc trong nhà, đặc biệt với trẻ nhỏ và người già"
+feature: "gia-dinh"
 ctaTitle: "Mỗi người trong nhà một lịch thuốc riêng, không lo nhầm lẫn"
 ctaDescription: "Nhóm Gia đình trong Thuốc ơi tách đơn thuốc và lời nhắc theo từng tài khoản, nên lịch uống thuốc của mỗi người không bị gộp lẫn vào nhau."
 faqs:
@@ -48,7 +50,7 @@ Trong khi chờ cấp cứu hoặc trên đường đến cơ sở y tế, cần
 
 ## Khi nào cần đi khám hoặc gọi cấp cứu ngay lập tức
 
-Gọi cấp cứu 115 hoặc đến cơ sở y tế gần nhất ngay khi: người uống nhầm có bất kỳ dấu hiệu bất thường nào kể trên; không rõ loại thuốc hoặc liều lượng đã uống; người uống nhầm là trẻ nhỏ, người già hoặc người có bệnh mạn tính; hoặc thuốc đã uống nhầm là loại cần kiểm soát đặc biệt. Ngay cả khi người đó có vẻ bình thường, vẫn nên liên hệ cơ sở y tế để được hướng dẫn theo dõi thêm, vì một số phản ứng không xuất hiện ngay.
+Gọi cấp cứu 115 hoặc đến cơ sở y tế gần nhất ngay khi: người uống nhầm có bất kỳ dấu hiệu bất thường nào kể trên; không rõ loại thuốc hoặc liều lượng đã uống; người uống nhầm là trẻ nhỏ, người già hoặc người có bệnh mạn tính; hoặc thuốc đã uống nhầm là loại cần kiểm soát đặc biệt. Ngay cả khi người đó có vẻ bình thường, vẫn nên liên hệ cơ sở y tế để được hướng dẫn theo dõi thêm, vì một số phản ứng không xuất hiện ngay. Trường hợp chỉ nghi ngờ uống trùng liều thuốc của chính mình (không phải thuốc của người khác), dấu hiệu cần để ý và cách theo dõi có khác một chút — xem thêm bài [quên liều hay uống trùng liều thuốc](/blog/dau-hieu-quen-lieu-uong-trung-lieu-thuoc/).
 
 ## Giảm rủi ro uống nhầm thuốc khi nhà có nhiều người cùng dùng thuốc
 
