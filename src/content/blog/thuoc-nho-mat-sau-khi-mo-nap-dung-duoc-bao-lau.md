@@ -2,8 +2,10 @@
 title: "Thuốc nhỏ mắt sau khi mở nắp dùng được bao lâu?"
 description: "Thuốc nhỏ mắt sau khi mở nắp thường chỉ nên dùng trong khoảng 15 ngày, ngắn hơn hạn sử dụng in trên hộp. Cách tự theo dõi và dấu hiệu nên bỏ lọ thuốc sớm hơn."
 publishDate: 2026-10-20
+updatedDate: 2026-12-02
 keyword: "thuốc nhỏ mắt sau khi mở nắp dùng được bao lâu"
 segment: "Người đang dùng thuốc nhỏ mắt nhiều ngày liên tục, băn khoăn lọ thuốc đã mở còn dùng được không"
+feature: "theo-doi-lieu-trinh"
 ctaTitle: "Theo dõi riêng từng lọ thuốc nhỏ mắt đang dùng"
 ctaDescription: "Nhập tay thuốc nhỏ mắt vào Thuốc ơi với giờ nhắc riêng, không giới hạn và không tính vào lượt quét AI hằng tháng — và theo dõi đã nhỏ đủ số lần trong ngày hay chưa."
 faqs:
