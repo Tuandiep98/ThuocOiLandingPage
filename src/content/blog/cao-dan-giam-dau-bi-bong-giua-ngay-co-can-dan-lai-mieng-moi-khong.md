@@ -22,7 +22,7 @@ Nếu miếng cao dán giảm đau bị bong, ướt hoặc rách trước khi h
 
 ## Vì sao cao dán hay bị bong trước khi hết thời gian quy định
 
-Cao dán giảm đau cần dính chắc vào da suốt một khoảng thời gian để hoạt chất thấm dần qua da, nhưng nhiều yếu tố khiến miếng dán bong sớm hơn dự kiến: da đổ mồ hôi hoặc nhiều dầu, dán ở vùng da cử động nhiều như khớp gối, khuỷu tay hoặc vùng lưng khi cúi xoay, tắm hoặc vận động mạnh ngay sau khi dán, hoặc dán lên da chưa lau khô, còn dính kem/dầu dưỡng. Miếng dán bong sớm không có nghĩa là hoạt chất đã hết tác dụng đúng như thời gian ghi trên bao bì — lượng thuốc đã thấm vào da trước đó vẫn còn, nên không nên coi mỗi lần bong là một lần "mất liều" cần bù hoàn toàn.
+Cao dán giảm đau cần dính chắc vào da suốt một khoảng thời gian để hoạt chất thấm dần qua da, nhưng nhiều yếu tố khiến miếng dán bong sớm hơn dự kiến: da đổ mồ hôi hoặc nhiều dầu, dán ở vùng da cử động nhiều như khớp gối, khuỷu tay hoặc vùng lưng khi cúi xoay, tắm hoặc vận động mạnh ngay sau khi dán, hoặc dán lên da chưa lau khô, còn dính kem/dầu dưỡng. Khi miếng dán bong sớm, nên thay bằng một miếng mới đúng vị trí đó, không dán thêm miếng thứ hai cùng lúc để "bù" cho khoảng thời gian đã mất.
 
 ## Dán miếng mới cần làm gì trước
 
