@@ -2,6 +2,7 @@
 title: "Uống thuốc cùng trà, cà phê có ảnh hưởng đến tác dụng thuốc không?"
 description: "Cà phê và trà chứa caffeine, tanin có thể làm giảm hấp thu hoặc tăng tác dụng phụ của một số thuốc. Nguyên tắc an toàn khi uống thuốc gần giờ dùng trà, cà phê."
 publishDate: 2026-10-21
+updatedDate: 2026-12-03
 keyword: "uống thuốc cùng trà, cà phê có ảnh hưởng đến tác dụng thuốc không"
 segment: "Người có thói quen uống trà hoặc cà phê hằng ngày, muốn biết có ảnh hưởng gì đến thuốc đang dùng không"
 ctaTitle: "Mỗi loại thuốc một giờ nhắc riêng, không lo trùng giờ uống trà, cà phê"
@@ -18,6 +19,8 @@ faqs:
 sources:
   - title: "Lưu ý khi dùng nước uống thuốc - VnExpress"
     url: "https://vnexpress.net/luu-y-khi-dung-nuoc-uong-thuoc-2253446.html"
+  - title: "Những thứ có thể ảnh hưởng đến thuốc của bạn - Vinmec"
+    url: "https://www.vinmec.com/vie/bai-viet/nhung-thu-co-the-anh-huong-den-thuoc-cua-ban-vi"
 ---
 
 Caffeine trong cà phê, trà và tanin trong trà có thể cản hấp thu hoặc tăng tác dụng phụ của một số thuốc, nhưng không phải thuốc nào cũng bị ảnh hưởng. Nguyên tắc an toàn chung: uống thuốc với nước lọc, uống trà, cà phê vào thời điểm khác, hỏi dược sĩ nếu không chắc chắn.
