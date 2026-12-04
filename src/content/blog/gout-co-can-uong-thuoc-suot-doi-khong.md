@@ -2,8 +2,10 @@
 title: "Gout có cần uống thuốc suốt đời không?"
 description: "Gout hiện chưa có cách chữa dứt điểm, nên phần lớn người bệnh cần tiếp tục dùng thuốc theo chỉ định bác sĩ để phòng tái phát, kể cả khi cơn đau đã hết."
 publishDate: 2026-10-22
+updatedDate: 2026-12-04
 keyword: "gout có cần uống thuốc suốt đời không"
 segment: "Người bị gout thấy cơn đau đã hết và thắc mắc có cần tiếp tục uống thuốc không"
+feature: "theo-doi-lieu-trinh"
 ctaTitle: "Theo dõi tiến trình uống thuốc gout qua từng tháng"
 ctaDescription: "Thuốc ơi tự tính số liều đã uống trên tổng liều theo thời gian và đưa ngày tái khám đọc được từ đơn thuốc vào lịch tuần — giúp bạn có số liệu cụ thể khi trao đổi lại với bác sĩ về việc tiếp tục hay điều chỉnh thuốc."
 faqs:
