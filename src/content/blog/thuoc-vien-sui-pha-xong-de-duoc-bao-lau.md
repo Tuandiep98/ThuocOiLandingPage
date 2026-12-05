@@ -2,8 +2,10 @@
 title: "Thuốc viên sủi pha xong để được bao lâu?"
 description: "Dung dịch viên sủi nên uống ngay sau khi tan hết, không pha trước để dành. Cách pha đúng, bảo quản viên sủi khô ráo và khi nào cần hỏi dược sĩ trước khi dùng."
 publishDate: 2026-10-23
+updatedDate: 2026-12-05
 keyword: "thuốc viên sủi pha xong để được bao lâu"
 segment: "Người đang pha viên sủi (vitamin, khoáng chất, hạ sốt...) hằng ngày, băn khoăn có thể pha trước để dành hay phải uống ngay"
+feature: "nhac-uong-thuoc"
 ctaTitle: "Nhắc đúng giờ pha viên sủi, không phải đoán"
 ctaDescription: "Nhập viên sủi đang dùng vào Thuốc ơi với giờ nhắc riêng theo nhịp sinh hoạt, không giới hạn số lần và không tính vào lượt quét đơn bằng AI hằng tháng."
 faqs:
