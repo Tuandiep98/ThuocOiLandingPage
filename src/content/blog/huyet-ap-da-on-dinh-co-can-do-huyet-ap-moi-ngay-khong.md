@@ -2,8 +2,10 @@
 title: "Huyết áp đã ổn định có cần đo huyết áp mỗi ngày không?"
 description: "Huyết áp ổn định không có nghĩa hết cần theo dõi. Tần suất đo huyết áp tại nhà khác nhau giữa người khỏe mạnh và người đang điều trị tăng huyết áp."
 publishDate: 2026-10-24
+updatedDate: 2026-12-06
 keyword: "huyết áp đã ổn định có cần đo huyết áp mỗi ngày không"
 segment: "Người đang điều trị tăng huyết áp, thấy chỉ số đã ổn định và thắc mắc có cần tiếp tục đo mỗi ngày không"
+feature: "theo-doi-lieu-trinh"
 ctaTitle: "Ghi lại chỉ số đo được, không chỉ nhớ 'vẫn ổn'"
 ctaDescription: "Thuốc ơi theo dõi tỉ lệ liều thuốc huyết áp đã uống trên tổng liều và tự thêm ngày tái khám đọc được từ đơn thuốc vào lịch tuần — để khi mang chỉ số huyết áp đã đo đến gặp bác sĩ, bạn có thêm dữ liệu cụ thể về việc uống thuốc đều hay không, thay vì chỉ nhớ chung chung."
 faqs:
