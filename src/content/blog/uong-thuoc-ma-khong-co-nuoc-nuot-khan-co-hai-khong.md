@@ -2,10 +2,12 @@
 title: "Uống thuốc không có nước, nuốt khan có hại không?"
 description: "Nuốt thuốc khan hoặc uống với quá ít nước có thể khiến viên thuốc mắc ở thực quản, gây viêm loét. Cách uống an toàn, đúng tư thế và khi nào cần đi khám."
 publishDate: 2026-10-25
+updatedDate: 2026-12-07
 keyword: "uống thuốc không có nước nuốt khan có hại không"
 segment: "Người uống thuốc viên, viên nang và muốn biết nuốt khan hoặc uống với rất ít nước có an toàn không"
-ctaTitle: "Nhắc đúng giờ, đúng cách dùng đọc được từ đơn"
-ctaDescription: "Thuốc ơi đọc đơn thuốc bằng AI và hiển thị lại cách dùng trong từng lời nhắc — còn lượng nước và tư thế khi uống luôn nên theo đúng hướng dẫn của bác sĩ, dược sĩ."
+feature: "nhac-uong-thuoc"
+ctaTitle: "Nhắc đúng giờ, cách dùng đọc được từ đơn"
+ctaDescription: "Thuốc ơi đọc đơn thuốc bằng AI và hiển thị lại tên thuốc, cách dùng ngay trong màn hình xác nhận — còn lượng nước và tư thế khi uống luôn nên theo đúng hướng dẫn của bác sĩ, dược sĩ."
 faqs:
   - question: "Viên nang (con nhộng) có dễ mắc ở thực quản hơn viên nén không?"
     answer: "Viên nang tiếp xúc với môi trường ẩm trong thực quản có thể mềm vỏ nhanh và dễ dính vào thành thực quản hơn, đặc biệt ở đoạn giữa — nơi thực quản hẹp nhất. Dù là viên nang hay viên nén, cách an toàn vẫn là uống với đủ nước và không nằm ngay sau khi uống."
@@ -54,6 +56,6 @@ Theo Bệnh viện Tâm Anh, các dấu hiệu tổn thương thực quản do t
 
 ## Nhắc uống thuốc đúng giờ, đúng cách dùng với Thuốc ơi
 
-Thuốc ơi đọc đơn thuốc bằng AI và hiển thị lại tên thuốc, cách dùng đọc được ngay trong màn hình xác nhận và trong mỗi lời nhắc theo buổi sáng, trưa, tối — giúp bạn nhớ uống đúng giờ dù không có ai nhắc. Còn lượng nước cần uống kèm, tư thế khi uống hay có cần tránh nằm ngay sau đó thì vẫn nên theo đúng hướng dẫn của bác sĩ, dược sĩ hoặc tờ hướng dẫn sử dụng đi kèm thuốc, vì mỗi loại thuốc có thể khác nhau.
+Thuốc ơi đọc đơn thuốc bằng AI và hiển thị lại tên thuốc, cách dùng ngay trong màn hình xác nhận khi quét đơn, để bạn đối chiếu với đơn gốc trước khi lưu. Đến giờ uống, ứng dụng gửi thông báo nhắc theo buổi sáng, trưa, tối với nút "Đã uống" và "Báo lại 10 phút", nhắc thêm một lần nếu sau 45 phút chưa xác nhận — nội dung thông báo trên màn hình khoá chỉ nói chung là có một lời nhắc, để giữ kín thông tin thuốc, chi tiết tên thuốc và cách dùng xem lại được trong ứng dụng. Còn lượng nước cần uống kèm, tư thế khi uống hay có cần tránh nằm ngay sau đó thì vẫn nên theo đúng hướng dẫn của bác sĩ, dược sĩ hoặc tờ hướng dẫn sử dụng đi kèm thuốc, vì mỗi loại thuốc có thể khác nhau.
 
 Tìm hiểu thêm về [uống thuốc trước, trong hay sau ăn sao cho đúng](/blog/uong-thuoc-truoc-an-trong-an-sau-an-dung-cach/) hoặc [uống thuốc cùng nước ép bưởi có an toàn không](/blog/uong-thuoc-cung-nuoc-ep-buoi-co-an-toan-khong/).
