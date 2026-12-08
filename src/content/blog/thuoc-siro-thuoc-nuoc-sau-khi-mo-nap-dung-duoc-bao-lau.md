@@ -2,8 +2,10 @@
 title: "Thuốc siro, thuốc nước sau khi mở nắp dùng được bao lâu?"
 description: "Thuốc siro, thuốc nước sau khi mở nắp không giữ hạn in trên hộp, và không có con số chung cho mọi loại. Cách đọc nhãn, bảo quản đúng, dấu hiệu nên bỏ chai sớm."
 publishDate: 2026-10-26
+updatedDate: 2026-12-08
 keyword: "thuốc siro, thuốc nước sau khi mở nắp dùng được bao lâu"
 segment: "Người đang dùng thuốc dạng siro, thuốc nước nhiều ngày, băn khoăn chai thuốc đã mở còn dùng được không"
+feature: "nhac-uong-thuoc"
 ctaTitle: "Ghi ngày mở nắp cùng lịch uống thuốc nước trong Thuốc ơi"
 ctaDescription: "Nhập tay thuốc dạng siro, thuốc nước vào Thuốc ơi với giờ nhắc riêng theo từng buổi, không giới hạn và không tính vào lượt quét đơn bằng AI hằng tháng — đồng thời theo dõi đã uống đủ số lần trong liệu trình hay chưa."
 faqs:
@@ -50,4 +52,4 @@ Dù còn trong mốc hạn dùng sau khi mở nắp, nên bỏ chai thuốc ngay
 
 ## Theo dõi ngày mở nắp cùng lịch uống thuốc nước trong Thuốc ơi
 
-Thuốc nước thường dùng trong nhiều ngày liên tục, nên dễ quên mất đã mở nắp chai từ khi nào nếu chỉ nhớ bằng trí nhớ. Khi nhập tay một loại thuốc nước vào Thuốc ơi, có thể đặt giờ nhắc riêng cho từng lần uống và theo dõi số lần đã uống so với tổng liệu trình — việc nhập tay này không giới hạn số lượng và không tính vào lượt quét đơn bằng AI hằng tháng, nên có thể dùng để ghi chú thêm ngày mở nắp cùng một chỗ với lịch nhắc, thay vì ghi riêng ra giấy dễ thất lạc. Có thể xem thêm [cách bảo quản thuốc tại nhà](/blog/cach-bao-quan-thuoc-tai-nha/) nói chung, hoặc [cách vứt bỏ thuốc hết hạn đúng cách](/blog/vut-bo-thuoc-het-han-dung-cach/) khi chai thuốc đã hết hạn dùng.
+Thuốc nước thường dùng trong nhiều ngày liên tục, nên dễ quên mất đã mở nắp chai từ khi nào nếu chỉ nhớ bằng trí nhớ. Khi nhập tay một loại thuốc nước vào Thuốc ơi, có thể đặt giờ nhắc riêng cho từng lần uống và theo dõi số lần đã uống so với tổng liệu trình — việc nhập tay này không giới hạn số lượng và không tính vào lượt quét đơn bằng AI hằng tháng, nên có thể dùng để ghi chú thêm ngày mở nắp cùng một chỗ với lịch nhắc, thay vì ghi riêng ra giấy dễ thất lạc. Có thể xem thêm [cách bảo quản thuốc tại nhà](/blog/cach-bao-quan-thuoc-tai-nha/) nói chung, [cách vứt bỏ thuốc hết hạn đúng cách](/blog/vut-bo-thuoc-het-han-dung-cach/) khi chai thuốc đã hết hạn dùng, hoặc câu hỏi tương tự với dạng thuốc khác ở bài [thuốc nhỏ mắt sau khi mở nắp dùng được bao lâu](/blog/thuoc-nho-mat-sau-khi-mo-nap-dung-duoc-bao-lau/).
