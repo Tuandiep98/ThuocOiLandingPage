@@ -42,9 +42,9 @@ Gặp một trong những dấu hiệu này, nên xem là "cần hỏi lại đ�
 
 ## Vai trò của việc đối chiếu kỹ trước khi lưu lịch nhắc thuốc
 
-Nếu bạn dùng ảnh chụp đơn để tạo lịch nhắc uống thuốc, bước đối chiếu lại nội dung đọc được với đơn gốc cũng là một cơ hội phát hiện sớm chỗ không khớp. Trong Thuốc ơi, AI xử lý ảnh đơn qua các bước tách biệt: đọc chữ chỉ chép lại nguyên văn, không suy đoán, và đoạn không chắc chắn được đánh dấu ngay trong kết quả; sau đó ứng dụng luôn hiển thị màn hình xác nhận để bạn tự đối chiếu với đơn gốc trước khi lịch nhắc được lưu lại. Đây là một lần soát lại thêm, không thay cho việc hỏi dược sĩ hoặc bác sĩ nếu bạn vẫn thấy nghi ngờ về nội dung đơn. Xem thêm ở trang [quét đơn thuốc bằng AI](/tinh-nang/quet-don-thuoc-ai/).
+Nếu bạn dùng ảnh chụp đơn để tạo lịch nhắc uống thuốc, việc đối chiếu kỹ nội dung đọc được với đơn gốc cũng là một cơ hội phát hiện sớm chỗ không khớp. Trong Thuốc ơi, bước đọc chữ chỉ chép lại nguyên văn, không suy đoán — đoạn không chắc chắn được đánh dấu — và ứng dụng luôn yêu cầu bạn xác nhận lại trước khi lưu lịch nhắc, không thay cho việc hỏi dược sĩ hoặc bác sĩ khi vẫn nghi ngờ. Xem thêm ở trang [quét đơn thuốc bằng AI](/tinh-nang/quet-don-thuoc-ai/).
 
-Việc chụp ảnh đơn rõ nét từ đầu cũng giúp giảm nguy cơ đọc nhầm — xem thêm [mẹo chụp ảnh đơn thuốc rõ nét để AI đọc đúng](/blog/meo-chup-anh-don-thuoc-ro-net-de-ai-doc-dung/). Nếu vấn đề của bạn là chữ viết tay khó đọc hơn là nghi ngờ nội dung sai, bài [đơn thuốc bác sĩ ghi tắt là gì, cách đọc để không uống sai](/blog/doc-hieu-don-thuoc-bac-si-ghi-tat/) có thể phù hợp hơn.
+Chụp ảnh đơn rõ nét từ đầu cũng giảm nguy cơ đọc nhầm, xem [mẹo chụp ảnh đơn thuốc rõ nét để AI đọc đúng](/blog/meo-chup-anh-don-thuoc-ro-net-de-ai-doc-dung/); nếu vấn đề là chữ khó đọc hơn là nghi sai nội dung, bài [đơn thuốc bác sĩ ghi tắt là gì](/blog/doc-hieu-don-thuoc-bac-si-ghi-tat/) phù hợp hơn.
 
 ## Khi nào nên hỏi bác sĩ, dược sĩ
 
