@@ -2,6 +2,7 @@
 title: "Uống thuốc bị nôn ngay sau khi uống có cần uống lại không?"
 description: "Vừa uống thuốc đã nôn ra không có quy tắc uống lại chung cho mọi loại thuốc. Những điều cần ghi nhận, vì sao không nên tự uống bù và khi nào cần đi khám."
 publishDate: 2026-10-27
+updatedDate: 2026-12-09
 keyword: "uống thuốc bị nôn ngay sau khi uống có cần uống lại không"
 segment: "Người vừa uống thuốc xong thì bị nôn, không biết liều đó đã tính chưa và có nên uống lại"
 feature: "theo-doi-lieu-trinh"
@@ -19,6 +20,8 @@ faqs:
 sources:
   - title: "Nôn ói sau khi dùng thuốc có cần uống thêm liều? - Vinmec"
     url: "https://www.vinmec.com/vie/bai-viet/non-oi-sau-khi-dung-thuoc-co-can-uong-them-lieu-vi"
+  - title: "Dấu hiệu cơ thể bạn đang mất nước - Vinmec"
+    url: "https://www.vinmec.com/vie/bai-viet/dau-hieu-co-ban-dang-mat-nuoc-vi"
 ---
 
 Uống thuốc xong bị nôn ngay thì không có quy tắc "uống lại" chung cho mọi thuốc. Câu trả lời tùy loại thuốc, thời gian từ lúc uống đến lúc nôn và có thấy thuốc trong chỗ nôn không. Đừng tự uống bù: đọc tờ hướng dẫn sử dụng và hỏi dược sĩ, bác sĩ.
@@ -56,7 +59,7 @@ Bài viết của Vinmec cũng nhấn mạnh trường hợp nôn nhiều lần 
 
 - Bất cứ khi nào bạn không chắc có nên uống lại liều vừa nôn ra hay không.
 - Nôn lặp lại nhiều lần, không giữ được nước hay thuốc trong người.
-- Có dấu hiệu mất nước: rất khát, môi khô, đi tiểu rất ít, choáng váng khi đứng dậy.
+- Có dấu hiệu mất nước: đi tiểu rất ít hoặc nước tiểu sậm màu, khô miệng, đau đầu, chóng mặt.
 - Nôn ra máu hoặc chất màu nâu đen, đau bụng dữ dội, lơ mơ, khó thở, sưng mặt môi — cần gọi cấp cứu hoặc đến cơ sở y tế ngay.
 - Lần nào uống một thuốc cũng bị buồn nôn, nôn: báo cho bác sĩ đã kê đơn, không tự ngưng thuốc.
 
