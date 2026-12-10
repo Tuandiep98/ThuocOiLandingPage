@@ -2,6 +2,7 @@
 title: "Cách xem hạn sử dụng thuốc trên vỉ, hộp: đọc EXP, HSD, NSX đúng"
 description: "Hạn sử dụng thuốc thường in sau chữ HSD, EXP hoặc Expiry. Cách đọc hạn ghi tháng/năm, phân biệt với ngày sản xuất, số lô và hạn dùng sau khi mở nắp."
 publishDate: 2026-10-28
+updatedDate: 2026-12-10
 keyword: "cách xem hạn sử dụng thuốc"
 segment: "Người đang dọn tủ thuốc hoặc cầm vỉ thuốc trên tay, không chắc dãy số nào là hạn sử dụng và hạn đó tính đến ngày nào"
 feature: "theo-doi-lieu-trinh"
@@ -63,6 +64,7 @@ Hạn sử dụng in sẵn chỉ đúng khi thuốc **còn nguyên bao bì và �
 - Nếu chuyển thuốc sang hộp chia thuốc theo ngày, ghi lại tên thuốc và HSD ra giấy dán kèm, và chỉ chia lượng đủ dùng trong ít ngày.
 - Mỗi lần mua thêm, xếp hộp có hạn gần hơn ra phía trước để dùng trước.
 - Định kỳ (ví dụ mỗi vài tháng) rà tủ thuốc gia đình; thuốc đã hết hạn thì xử lý theo hướng dẫn trong bài [vứt bỏ thuốc hết hạn đúng cách](/blog/vut-bo-thuoc-het-han-dung-cach/), không để lẫn với thuốc đang dùng.
+- Trước một chuyến đi dài như về quê ăn Tết, kiểm tra lại hạn dùng của từng vỉ/hộp sẽ mang theo để tránh mang nhầm thuốc đã hết hạn. Xem thêm [chuẩn bị thuốc trước khi về quê ăn Tết](/blog/chuan-bi-thuoc-khi-ve-que-an-tet/).
 
 ## Khi nào nên hỏi bác sĩ, dược sĩ
 
