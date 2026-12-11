@@ -2,6 +2,7 @@
 title: "Tiểu đường: uống thuốc trước hay sau khi tập thể dục?"
 description: "Không có giờ uống thuốc tiểu đường chung cho mọi người khi tập thể dục. Vì sao vận động làm đổi đường huyết, cách tập an toàn và điều cần hỏi bác sĩ."
 publishDate: 2026-10-29
+updatedDate: 2026-12-11
 keyword: "tiểu đường uống thuốc trước hay sau khi tập thể dục"
 segment: "Người đang dùng thuốc tiểu đường muốn tập thể dục đều mà không lo hạ đường huyết"
 feature: "nhac-uong-thuoc"
@@ -49,6 +50,7 @@ Vì vậy, nếu tờ hướng dẫn sử dụng hoặc đơn thuốc ghi rõ u�
 - **Đo đường huyết theo lịch bác sĩ dặn** — trước, trong và sau khi tập nếu được hướng dẫn — thay vì đoán theo cảm giác.
 - **Mang theo kẹo, viên đường hoặc đồ uống có đường** mỗi khi đi tập, nhất là khi chạy bộ, đạp xe đường dài.
 - **Giữ giờ tập và giờ uống thuốc tương đối ổn định** mỗi ngày, để bác sĩ dễ đánh giá và bạn dễ nhận ra khi có gì bất thường.
+- **Đo lại đường huyết trước khi đi ngủ sau một buổi tập nặng hoặc kéo dài**, vì theo Vinmec tác động làm giảm đường huyết có thể còn kéo dài nhiều giờ, kể cả về đêm.
 - **Ghi lại những lần thấy mệt, run, vã mồ hôi khi tập** (giờ tập, giờ uống thuốc, giờ ăn) để mang theo khi tái khám.
 
 ## Dấu hiệu hạ đường huyết cần dừng tập ngay
