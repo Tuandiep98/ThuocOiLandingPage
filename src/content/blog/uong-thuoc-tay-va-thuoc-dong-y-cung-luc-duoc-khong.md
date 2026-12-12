@@ -2,6 +2,7 @@
 title: "Uống thuốc tây và thuốc đông y cùng lúc được không?"
 description: "Tự ý uống thuốc tây cùng thuốc đông y, thuốc nam có thể gây tương tác bất lợi. Vì sao nên hỏi bác sĩ trước, cần khai báo gì và những dấu hiệu cần đi khám."
 publishDate: 2026-10-30
+updatedDate: 2026-12-12
 keyword: "uống thuốc tây và thuốc đông y cùng lúc được không"
 segment: "Người đang dùng thuốc tây theo đơn và muốn uống thêm thuốc đông y, thuốc nam hoặc thuốc bắc"
 feature: "nhac-uong-thuoc"
@@ -52,7 +53,7 @@ Từ đó, hãy hỏi rõ: có dùng chung được không, nếu được thì 
 
 ## Khi nào nên hỏi bác sĩ, dược sĩ
 
-- Trước khi bắt đầu bất kỳ thuốc đông y, thuốc nam nào trong lúc đang dùng thuốc tây theo đơn — nhất là thuốc cho bệnh mạn tính như huyết áp, tiểu đường, tim mạch.
+- Trước khi bắt đầu bất kỳ thuốc đông y, thuốc nam nào trong lúc đang dùng thuốc tây theo đơn — nhất là thuốc cho bệnh mạn tính cần uống đều, lâu dài như [huyết áp](/blog/tang-huyet-ap-co-phai-uong-thuoc-suot-doi-khong/), tiểu đường, tim mạch.
 - Khi bác sĩ đông y và bác sĩ tây y là hai người khác nhau và chưa ai biết toàn bộ những gì bạn đang dùng.
 - Khi thấy cơ thể có thay đổi bất thường sau khi uống thêm thuốc đông y, chẳng hạn chóng mặt, mệt lả, vã mồ hôi, chảy máu hoặc bầm tím bất thường — nên đi khám sớm và mang theo các loại thuốc đang dùng.
 - Khi khó thở, lơ mơ, ngất hoặc có dấu hiệu ngộ độc sau khi uống thuốc — gọi cấp cứu ngay.
