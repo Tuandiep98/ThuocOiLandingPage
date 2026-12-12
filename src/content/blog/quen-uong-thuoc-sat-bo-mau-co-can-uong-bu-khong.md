@@ -21,15 +21,15 @@ sources:
     url: "https://www.vinmec.com/vie/bai-viet/uong-che-pham-bo-sung-sat-nhu-nao-la-dung-vi"
 ---
 
-Quên một liều viên sắt bổ sung thường không cần uống bù gấp đôi: theo Vinmec, cách xử trí phổ biến là bỏ qua liều đã quên và uống liều tiếp theo như bình thường vào đúng giờ đã định, không dồn hai liều cùng lúc.
+Quên một liều viên sắt bổ sung không cần uống bù gấp đôi để bắt kịp — theo Vinmec, không nên dùng gấp đôi liều để bù liều đã quên. Cách xử trí cụ thể, như uống ngay khi nhớ hay chờ liều sau, nên theo tờ hướng dẫn sử dụng hoặc lời bác sĩ, dược sĩ đã dặn.
 
 ## Vì sao quên liều sắt dễ xảy ra hơn nhiều thuốc khác
 
 Viên sắt bổ sung cho người thiếu máu thiếu sắt thường phải uống liên tục trong nhiều tháng, trong khi các chỉ số máu thường cải thiện rất chậm và triệu chứng (mệt, da nhợt, chóng mặt) không biến mất ngay sau vài ngày uống thuốc. Vì không thấy hiệu quả rõ rệt ngay, người dùng dễ xem việc uống mỗi ngày là không cấp bách, nên càng dễ bỏ quên một vài liều so với thuốc điều trị triệu chứng cấp. Đây là lý do nhiều bài hướng dẫn sức khỏe thường nhắc người bệnh nên duy trì đều, không tự dừng khi chưa hết đợt bác sĩ chỉ định.
 
-## Quên một liều thì làm gì
+## Quên một liều thì nên làm gì
 
-Theo bài hướng dẫn dùng chế phẩm bổ sung sắt của Vinmec, nếu quên một liều thì nên bỏ qua liều đã quên và uống liều kế tiếp vào giờ bình thường — không uống gấp đôi liều để bù, vì uống quá nhiều sắt trong một lần có thể gây khó chịu đường tiêu hóa hơn là giúp bù lại nhanh hơn. Nguyên tắc này áp dụng cho trường hợp quên một liều đơn lẻ; nó không thay thế hướng dẫn cụ thể ghi trên tờ hướng dẫn sử dụng đi kèm sản phẩm hoặc lời bác sĩ đã dặn khi kê đơn, vì liều và lịch uống sắt được quyết định dựa trên xét nghiệm máu và mức độ thiếu máu của từng người.
+Theo bài hướng dẫn dùng chế phẩm bổ sung sắt của Vinmec, điều cần tránh nhất khi quên một liều là tự uống gấp đôi liều sau đó để bù — uống quá nhiều sắt trong một lần dễ gây khó chịu đường tiêu hóa hơn là giúp bù lại nhanh hơn. Ngoài nguyên tắc "không gấp đôi" này, cách xử trí chính xác cho từng trường hợp (uống ngay khi nhớ ra hay chờ đến liều kế tiếp) không giống nhau giữa các loại viên sắt và phác đồ, nên cách an toàn nhất là đọc tờ hướng dẫn sử dụng đi kèm sản phẩm hoặc hỏi lại bác sĩ, dược sĩ đã kê đơn — đặc biệt nên hỏi trước ngay từ khi mới được kê thuốc, để biết phải làm gì nếu lỡ quên.
 
 ## Những yếu tố khiến dễ quên liều sắt hơn
 
