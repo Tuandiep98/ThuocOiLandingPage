@@ -2,6 +2,7 @@
 title: "Mất thẻ bảo hiểm y tế có đi khám, lĩnh thuốc được không?"
 description: "Mất thẻ BHYT giấy vẫn có thể khám, lĩnh thuốc bảo hiểm bằng căn cước gắn chip, VNeID mức 2 hoặc thẻ điện tử trên VssID. Cần chuẩn bị gì và khi nào xin cấp lại."
 publishDate: 2026-10-31
+updatedDate: 2026-12-13
 keyword: "mất thẻ bảo hiểm y tế có lĩnh thuốc được không"
 segment: "Người khám, lĩnh thuốc bảo hiểm y tế định kỳ vừa làm mất hoặc để quên thẻ BHYT giấy"
 feature: "theo-doi-lieu-trinh"
@@ -42,7 +43,7 @@ Nghĩa là mất thẻ giấy không làm mất quyền lợi BHYT — thẻ ch�
 Trang Chính sách online của Chinhphu.vn (BHXH tỉnh Tây Ninh trả lời) nêu ba cách đi khám không cần mang thẻ BHYT:
 
 1. **Căn cước công dân gắn chip** — cơ sở khám chữa bệnh quét mã để tra cứu thông tin BHYT.
-2. **Ứng dụng VNeID** (định danh mức 2) — mở thẻ BHYT đã tích hợp trong ứng dụng để đưa nhân viên y tế.
+2. **Ứng dụng VNeID** (định danh mức 2) — vào mục "Ví giấy tờ", chọn thẻ BHYT, nhập mã kiểm chứng rồi đưa hình ảnh thẻ cho nhân viên y tế.
 3. **Ứng dụng VssID** của BHXH — vào mục "Quản lý cá nhân", chọn "Thẻ BHYT", rồi chọn sử dụng hoặc xem hình ảnh thẻ.
 
 Theo hướng dẫn của BHXH Việt Nam trên Chinhphu.vn, nếu tài khoản VssID vẫn gắn số chứng minh nhân dân cũ, cần cập nhật số căn cước để dữ liệu đồng bộ. Nên kiểm tra việc này ở nhà từ trước, không đợi đến lúc đứng ở quầy tiếp đón.
