@@ -2,6 +2,7 @@
 title: "Bị dị ứng thuốc phải làm sao? Dấu hiệu nhận biết và khi nào cần cấp cứu"
 description: "Dị ứng thuốc có thể xuất hiện sau vài phút hoặc vài tuần. Dấu hiệu thường gặp, dấu hiệu cần gọi cấp cứu, nên làm gì ngay và cách ghi nhớ thuốc từng gây dị ứng."
 publishDate: 2026-11-01
+updatedDate: 2026-12-14
 keyword: "bị dị ứng thuốc phải làm sao"
 segment: "Người vừa dùng thuốc thấy nổi mẩn, ngứa, sưng và lo không biết có phải dị ứng thuốc"
 feature: "theo-doi-lieu-trinh"
@@ -58,7 +59,7 @@ Gọi 115 hoặc đến ngay cơ sở y tế gần nhất nếu sau khi dùng th
 - Phát ban lan khắp người.
 - Da nổi bọng nước, bong tróc, hoặc loét ở miệng, mắt.
 
-Những phản ứng nặng có thể diễn tiến rất nhanh và đe doạ tính mạng — đừng chờ xem có tự hết không, và đừng tự lái xe đi viện nếu đang khó thở hay choáng.
+Theo Vinmec, đây có thể là dấu hiệu của các phản ứng da nặng như hội chứng Stevens-Johnson hoặc Lyell — những phản ứng nặng có thể diễn tiến rất nhanh và đe doạ tính mạng. Đừng chờ xem có tự hết không, và đừng tự lái xe đi viện nếu đang khó thở hay choáng.
 
 ## Nghi bị dị ứng thuốc: nên làm gì ngay
 
