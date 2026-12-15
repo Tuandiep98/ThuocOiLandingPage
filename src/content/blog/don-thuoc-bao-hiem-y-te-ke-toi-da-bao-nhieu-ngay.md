@@ -2,6 +2,7 @@
 title: "Đơn thuốc bảo hiểm y tế được kê tối đa bao nhiêu ngày?"
 description: "Đơn thuốc ngoại trú thường kê tối đa 30 ngày; bệnh thuộc danh mục 252 bệnh của Thông tư 26/2025/TT-BYT có thể được kê đến 90 ngày, do bác sĩ quyết định."
 publishDate: 2026-11-02
+updatedDate: 2026-12-15
 keyword: "đơn thuốc bảo hiểm y tế kê tối đa bao nhiêu ngày"
 segment: "Người bệnh mạn tính khám, lĩnh thuốc ngoại trú bảo hiểm y tế và muốn biết mỗi đợt được kê bao nhiêu ngày thuốc"
 feature: "theo-doi-lieu-trinh"
@@ -47,7 +48,7 @@ Ba điểm hay bị hiểu nhầm:
 
 ## Danh mục có thể mở rộng — nhưng hiện vẫn là dự thảo
 
-Theo Báo Điện tử Chính phủ (21/9/2026), Bộ Y tế đang lấy ý kiến dự thảo Thông tư sửa đổi, bổ sung Thông tư 26/2025/TT-BYT, đề xuất mở rộng danh mục kê đơn trên 30 ngày từ 252 lên 372 bệnh, nhóm bệnh. Tại thời điểm viết bài, đây vẫn là đề xuất chưa có hiệu lực; khi văn bản chính thức được ban hành, danh mục áp dụng có thể khác so với dự thảo.
+Theo Báo Điện tử Chính phủ (21/9/2026), Bộ Y tế đang lấy ý kiến dự thảo Thông tư sửa đổi, bổ sung Thông tư 26/2025/TT-BYT, đề xuất mở rộng danh mục kê đơn trên 30 ngày từ 252 lên 372 bệnh, nhóm bệnh. Đến giữa tháng 12/2026, đây vẫn là đề xuất đang lấy ý kiến, chưa có hiệu lực; khi văn bản chính thức được ban hành, danh mục và số ngày áp dụng có thể khác so với dự thảo, nên đừng cho rằng bệnh của mình đã tự động được thêm vào danh mục 90 ngày chỉ vì đã có thông tin về dự thảo này.
 
 ## Đang được kê 30 ngày dù bệnh đã ổn định thì làm gì
 
