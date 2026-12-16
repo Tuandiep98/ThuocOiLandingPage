@@ -2,6 +2,7 @@
 title: "Uống thuốc xong nằm ngay có sao không?"
 description: "Nằm ngay sau khi uống thuốc viên làm thuốc dễ mắc lại ở thực quản, gây đau rát, loét. Nên ngồi thẳng bao lâu, thuốc buổi tối và người nằm một chỗ cần lưu ý gì."
 publishDate: 2026-11-03
+updatedDate: 2026-12-16
 keyword: "uống thuốc xong nằm ngay có sao không"
 segment: "Người hay uống thuốc buổi tối rồi đi ngủ luôn, hoặc đang chăm người thân phải nằm nhiều"
 feature: "nhac-uong-thuoc"
@@ -65,6 +66,8 @@ Người cao tuổi có nhu động thực quản yếu hơn nên dễ bị loé
 
 - Đau rát khi nuốt, cảm giác vướng hoặc nghẹn ở cổ họng, sau xương ức.
 - Đau sau xương ức hoặc nuốt khó kéo dài, không hết sau một lúc.
+
+Nếu ngay lúc uống bạn đã cảm thấy viên thuốc mắc lại ở cổ họng, xem [uống thuốc bị nghẹn, mắc ở cổ họng phải làm sao](/blog/uong-thuoc-bi-nghen-mac-o-co-hong-phai-lam-sao/) để biết cách xử lý ngay lúc đó.
 
 Vinmec lưu ý các triệu chứng tổn thương thực quản do thuốc có thể xuất hiện sau khi uống khoảng 24–48 giờ và dễ bị nhầm với đau dạ dày hay trào ngược, nên đừng bỏ qua nếu bạn nhớ mình từng uống thuốc rồi nằm ngay.
 
