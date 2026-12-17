@@ -2,6 +2,7 @@
 title: "Cách nhớ uống thuốc đúng giờ cho người bệnh thận mạn"
 description: "Người bệnh thận mạn thường phải uống nhiều loại thuốc cùng lúc, mỗi loại một nhịp riêng. Cách sắp xếp để nhớ đúng giờ, đúng thuốc, không tự ý bỏ hay đổi thuốc."
 publishDate: 2026-11-04
+updatedDate: 2026-12-17
 keyword: "cách nhớ uống thuốc đúng giờ bệnh thận mạn"
 segment: "Người bệnh thận mạn đang điều trị dài hạn, thường phải uống nhiều loại thuốc cùng lúc theo chỉ định của bác sĩ chuyên khoa thận"
 feature: "nhac-uong-thuoc"
@@ -29,7 +30,7 @@ Thận suy giảm chức năng thường khiến bác sĩ phải kê nhiều lo�
 
 ## Gom thuốc theo đúng buổi, không trộn lẫn các loại
 
-Với nhiều loại thuốc uống trong ngày, cách dễ kiểm soát nhất là tách riêng theo từng buổi uống (sáng, trưa, tối) đúng theo chỉ định, thay vì để chung một chỗ rồi tự nhớ loại nào uống lúc nào. Giữ nguyên vỉ hoặc hộp có nhãn tên thuốc để dễ đối chiếu khi cần, và nếu dùng hộp chia liều theo ngày, nên chia lại mỗi khi có đơn thuốc mới để tránh dùng nhầm thuốc đã đổi hoặc ngừng từ đơn cũ.
+Với nhiều loại thuốc uống trong ngày, cách dễ kiểm soát nhất là tách riêng theo từng buổi uống (sáng, trưa, tối) đúng theo chỉ định, thay vì để chung một chỗ rồi tự nhớ loại nào uống lúc nào. Giữ nguyên vỉ hoặc hộp có nhãn tên thuốc để dễ đối chiếu khi cần, và nếu dùng [hộp chia liều theo ngày](/blog/hop-chia-thuoc-theo-ngay-va-app-nhac-thuoc/), nên chia lại mỗi khi có đơn thuốc mới để tránh dùng nhầm thuốc đã đổi hoặc ngừng từ đơn cũ.
 
 ## Không tự ý bỏ, đổi hoặc thêm thuốc
 
