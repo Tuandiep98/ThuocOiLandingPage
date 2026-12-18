@@ -5,6 +5,7 @@ publishDate: 2026-11-05
 keyword: "đơn thuốc viết tay không có dấu, không có chữ ký bác sĩ có hợp lệ không"
 segment: "Người cầm đơn thuốc giấy viết tay, băn khoăn đơn thiếu dấu hoặc chữ ký thì nhà thuốc có bán theo đơn không"
 feature: "quet-don-thuoc-ai"
+updatedDate: 2026-12-18
 ctaTitle: "Đơn viết tay khó đọc? Đối chiếu từng dòng trước khi lưu lịch"
 ctaDescription: "Thuốc ơi đọc cả ảnh đơn viết tay, đánh dấu những đoạn chưa chắc chắn và luôn để bạn xem lại, xác nhận trước khi tạo lịch nhắc — chỗ nào chưa rõ, hỏi dược sĩ rồi nhập tay."
 faqs:
@@ -48,7 +49,7 @@ Vài điểm nên tự kiểm tra trên đơn trước khi đi mua thuốc:
 
 ## Nhà thuốc có thể từ chối bán theo đơn khi nào
 
-Theo quy định Thực hành tốt cơ sở bán lẻ thuốc (GPP) của Bộ Y tế, người bán lẻ phải bán đúng theo đơn và **có quyền từ chối bán thuốc theo đơn** khi đơn không hợp lệ, có sai sót hoặc nghi vấn, hoặc kê không nhằm mục đích chữa bệnh — kèm theo việc giải thích rõ cho người mua. Nếu đơn không rõ tên thuốc, hàm lượng, số lượng hoặc có sai phạm về pháp lý, chuyên môn, người bán phải thông báo lại cho người kê đơn.
+Theo quy định Thực hành tốt cơ sở bán lẻ thuốc (GPP) của Bộ Y tế, người bán lẻ phải bán đúng theo đơn và **có quyền từ chối bán thuốc theo đơn** khi đơn không hợp lệ, có sai sót hoặc nghi vấn, hoặc kê không nhằm mục đích chữa bệnh — kèm theo việc giải thích rõ cho người mua. Nếu đơn không rõ tên thuốc, hàm lượng, số lượng hoặc có sai phạm về pháp lý, chuyên môn, người bán phải thông báo lại cho người kê đơn — cùng cách xử lý như khi nghi [đơn thuốc ghi sai tên thuốc, liều dùng](/blog/don-thuoc-ghi-sai-ten-thuoc-lieu-dung-phai-lam-sao/).
 
 Vì vậy, khi bị từ chối, đừng tìm nhà thuốc khác "dễ hơn". Hãy hỏi rõ đơn đang thiếu hoặc sai ở điểm nào, rồi quay lại bác sĩ hoặc cơ sở đã kê để được kê lại cho đúng. Nếu lý do là đơn đã quá lâu, xem thêm [đơn thuốc có thời hạn bao lâu](/blog/don-thuoc-co-thoi-han-bao-lau/) và vì sao [không nên dùng lại đơn thuốc cũ](/blog/co-nen-dung-lai-don-thuoc-cu/).
 
