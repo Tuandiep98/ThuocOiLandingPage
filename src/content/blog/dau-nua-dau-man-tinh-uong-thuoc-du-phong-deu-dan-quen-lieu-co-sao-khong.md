@@ -21,7 +21,7 @@ sources:
     url: "https://www.vinmec.com/vie/bai-viet/co-nen-dung-thuoc-du-phong-dau-nua-dau-vi"
 ---
 
-Thuốc dự phòng đau nửa đầu cần uống đều mỗi ngày theo chỉ định, kể cả hôm không đau đầu, vì hiệu quả thường tích luỹ dần qua nhiều tuần chứ không đến ngay. Quên một liều không cần hoảng, nhưng không tự uống bù gấp đôi — hãy theo tờ hướng dẫn sử dụng thuốc hoặc hỏi dược sĩ, bác sĩ đang điều trị.
+Thuốc dự phòng đau nửa đầu cần uống đều mỗi ngày, kể cả hôm không đau, vì hiệu quả tích luỹ dần qua nhiều tuần chứ không đến ngay. Quên một liều không cần hoảng, nhưng đừng tự uống bù gấp đôi — hãy theo tờ hướng dẫn thuốc hoặc hỏi dược sĩ, bác sĩ điều trị.
 
 ## Thuốc dự phòng khác thuốc cắt cơn ở điểm nào
 
