@@ -21,6 +21,7 @@ sources:
     url: "https://www.vinmec.com/vie/bai-viet/lam-nao-de-tang-tuan-thu-dieu-tri-thuoc-vi"
   - title: "Failure to take prescribed medicine for chronic diseases is a massive, world-wide problem — WHO"
     url: "https://www.who.int/news/item/01-07-2003-failure-to-take-prescribed-medicine-for-chronic-diseases-is-a-massive-world-wide-problem"
+updatedDate: 2026-12-19
 ---
 
 Thuốc uống cách ngày hoặc mỗi tuần một lần dễ bị quên hơn thuốc hằng ngày, vì không có nhịp lặp lại mỗi sáng để bám vào. Cách khắc phục: hiểu đúng chữ trên đơn, đánh dấu trước ngày cần uống lên lịch, gạch đi sau mỗi lần uống, và hỏi dược sĩ trước nếu lỡ quên thì làm gì.
@@ -68,6 +69,7 @@ Khi bạn [chụp đơn thuốc để Thuốc ơi đọc bằng AI](/tinh-nang/q
 - Khi quên một lần uống và không chắc nên làm gì tiếp theo.
 - Khi lịch hiện tại quá khó theo và bạn muốn đổi sang lịch khác dễ nhớ hơn.
 - Khi một đơn có cả thuốc hằng ngày lẫn thuốc không uống hằng ngày và bạn sợ nhầm giữa hai loại.
+- Khi muốn nhờ dược sĩ giúp sắp xếp lại giờ hoặc ngày uống cho phù hợp hơn với sinh hoạt hằng ngày của bạn — theo Vinmec, đây là một trong những cách giúp tăng khả năng uống thuốc đúng lịch.
 - Khi thấy bất kỳ dấu hiệu bất thường nào sau khi uống thuốc. Nếu triệu chứng nặng, hãy đi khám hoặc gọi cấp cứu ngay.
 
 Xem thêm [Lịch uống thuốc mẫu: các kiểu nhịp uống thường gặp trong một đơn thuốc](/blog/cac-kieu-lich-uong-thuoc-mau-thuong-gap/) để sắp xếp tổng thể khi một đơn có nhiều nhịp uống khác nhau.
