@@ -2,6 +2,7 @@
 title: "Mua thuốc kê đơn ở nhà thuốc có cần mang theo đơn không?"
 description: "Có: thuốc kê đơn chỉ được bán khi người mua có đơn, giấy hoặc điện tử. Nên mang gì khi đi mua, giữ đơn ra sao và khi nào cần tái khám để kê đơn mới."
 publishDate: 2026-11-07
+updatedDate: 2026-12-20
 keyword: "mua thuốc kê đơn ở nhà thuốc có cần mang theo đơn không"
 segment: "Người cần mua thuốc theo đơn bác sĩ ở nhà thuốc ngoài bệnh viện, chưa rõ phải mang đơn gì và nhà thuốc sẽ kiểm tra những gì"
 feature: "theo-doi-lieu-trinh"
@@ -47,7 +48,7 @@ Một lưu ý về thời gian: thông tư quy định người bệnh **lĩnh t
 
 Theo GPP, khi bán theo đơn, người bán phải bán đúng thuốc trong đơn, hướng dẫn bạn cách dùng và nhắc thực hiện đúng đơn. Nhà thuốc cũng phải ghi chép thông tin khi bán thuốc kê đơn, chẳng hạn số hiệu đơn, người kê đơn và cơ sở khám — đó là lý do bạn có thể thấy người bán ghi lại các thông tin này từ đơn.
 
-Nếu đơn **không hợp lệ, có sai sót hoặc có điểm nghi vấn**, nhà thuốc có quyền từ chối bán và phải thông báo lại cho người kê đơn khi đơn không rõ tên thuốc, hàm lượng, số lượng. Việc thay một thuốc trong đơn bằng thuốc khác cùng hoạt chất chỉ do người có bằng dược sĩ thực hiện và cần bạn đồng ý. Đơn viết tay thiếu chữ ký hay có chỗ sửa thì xem thêm bài [đơn thuốc viết tay không có dấu, không có chữ ký có hợp lệ không](/blog/don-thuoc-viet-tay-khong-co-dau-co-hop-le-khong/).
+Nếu đơn **không hợp lệ, có sai sót hoặc có điểm nghi vấn**, nhà thuốc có quyền từ chối bán và phải thông báo lại cho người kê đơn khi đơn không rõ tên thuốc, hàm lượng, số lượng. Việc thay một thuốc trong đơn bằng thuốc khác cùng hoạt chất chỉ do người có bằng dược sĩ thực hiện và cần bạn đồng ý. Đơn viết tay thiếu chữ ký hay có chỗ sửa thì xem thêm bài [đơn thuốc viết tay không có dấu, không có chữ ký có hợp lệ không](/blog/don-thuoc-viet-tay-khong-co-dau-co-hop-le-khong/); còn nếu đơn đến từ một buổi khám bệnh qua app hoặc video call, nhà thuốc có thể xác minh kỹ hơn trước khi bán — xem [đơn thuốc khám từ xa (online) có được nhà thuốc chấp nhận không](/blog/don-thuoc-kham-tu-xa-online-co-duoc-nha-thuoc-chap-nhan-khong/).
 
 ## Vì sao nên giữ đơn kỹ sau khi mua
 
