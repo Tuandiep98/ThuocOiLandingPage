@@ -2,6 +2,7 @@
 title: "Mang thuốc lên máy bay cần giấy tờ gì?"
 description: "Bay nội địa thường không giới hạn dung tích thuốc; bay quốc tế, thuốc lỏng trên 100ml cần đơn thuốc ghi rõ người kê đơn. Nên chuẩn bị gì trước khi ra sân bay."
 publishDate: 2026-11-08
+updatedDate: 2026-12-21
 keyword: "mang thuốc theo người khi đi máy bay cần giấy tờ gì"
 segment: "Người đang dùng thuốc theo đơn, sắp đi máy bay và chưa rõ thuốc nên để ở đâu, cần mang giấy tờ gì qua cửa an ninh"
 feature: "theo-doi-lieu-trinh"
@@ -32,6 +33,8 @@ Thuốc cá nhân thường mang lên máy bay được. Theo Vietnam Airlines, 
 Theo trang hành lý của Vietnam Airlines, trên các chuyến bay nội địa, hãng **không giới hạn dung tích chất lỏng** trong hành lý xách tay, miễn là đáp ứng quy định về số kiện, trọng lượng và kích thước (trừ chất lỏng có mùi và đồ uống có cồn, có quy định riêng). Nghĩa là một lọ thuốc nước hay siro dùng hằng ngày thường không phải chia nhỏ khi bay trong nước.
 
 Mỗi hãng bay tự công bố quy định hành lý của mình, nên nếu bay hãng khác, hãy đọc mục hành lý trên trang chính thức của hãng đó trước ngày đi.
+
+Nếu chuyến bay này là để về quê ăn Tết hoặc nghỉ dài ngày, nhà thuốc quen ở quê cũng có thể giảm giờ mở hoặc đóng cửa mấy ngày Tết — xem thêm [chuẩn bị thuốc trước khi về quê ăn Tết](/blog/chuan-bi-thuoc-khi-ve-que-an-tet/) để biết cách mang đủ thuốc và giữ lịch uống không bị xáo trộn trong kỳ nghỉ.
 
 ## Bay quốc tế: quy định 100ml và ngoại lệ cho thuốc có đơn
 
