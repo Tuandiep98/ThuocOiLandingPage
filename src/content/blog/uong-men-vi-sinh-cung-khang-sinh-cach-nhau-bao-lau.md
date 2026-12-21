@@ -21,7 +21,7 @@ sources:
     url: "https://www.vinmec.com/vie/bai-viet/ban-nen-gi-trong-va-sau-khi-dung-khang-sinh-vi"
 ---
 
-Uống men vi sinh cùng lúc với kháng sinh có thể làm giảm tác dụng của men, vì kháng sinh không phân biệt vi khuẩn gây bệnh và lợi khuẩn. Nên uống men vi sinh cách xa giờ uống kháng sinh vài giờ thay vì cùng lúc; khoảng cách cụ thể nên xem trên nhãn sản phẩm hoặc hỏi dược sĩ.
+Uống men vi sinh cùng lúc với kháng sinh có thể làm giảm tác dụng của men, vì kháng sinh không phân biệt vi khuẩn gây bệnh và lợi khuẩn. Nên uống men vi sinh cách xa giờ uống kháng sinh vài giờ; khoảng cách cụ thể nên xem trên nhãn sản phẩm hoặc hỏi dược sĩ.
 
 ## Vì sao không nên uống cùng một lúc
 
