@@ -2,6 +2,7 @@
 title: "Hen suyễn, COPD: vì sao phải xịt thuốc duy trì đều mỗi ngày dù không khó thở?"
 description: "Thuốc xịt duy trì và thuốc cắt cơn khác nhau thế nào, vì sao phải dùng đều cả khi thấy khỏe, cách nhớ giờ xịt và khi nào cần tái khám."
 publishDate: 2026-11-09
+updatedDate: 2026-12-22
 keyword: "hen suyễn copd ống hít nhắc giờ xịt thuốc"
 segment: "Người bị hen suyễn hoặc COPD được kê thuốc xịt, thuốc hít dùng hằng ngày"
 feature: "nhac-uong-thuoc"
@@ -54,6 +55,7 @@ WHO cũng lưu ý rằng thuốc dạng hít phải dùng đúng kỹ thuật, c
 - **Đánh dấu sau mỗi lần xịt.** Gạch lên lịch hoặc bấm xác nhận trên điện thoại, để khi phân vân "sáng nay xịt chưa" chỉ cần nhìn lại.
 - **Để ý ngày sắp hết thuốc.** Hết bình giữa chừng là lý do hay gặp khiến lịch bị đứt. Hẹn mua hoặc lĩnh thuốc trước khi hết vài ngày.
 - **Hỏi trước nếu lỡ quên thì làm gì.** Cách xử lý tùy từng loại thuốc, nên hãy đọc tờ hướng dẫn và hỏi dược sĩ hoặc bác sĩ, không tự xịt bù hay xịt gấp đôi. Xem thêm [Quên uống thuốc 1 lần có sao không?](/blog/quen-uong-thuoc-1-lan-co-sao-khong/) về các nguyên tắc chung.
+- **Súc miệng sau khi xịt nếu bác sĩ dặn vậy.** Với một số loại thuốc duy trì, Vinmec khuyến cáo súc miệng sạch và nhổ ra ngay sau khi dùng để giảm nguy cơ khàn giọng, nấm miệng. Hỏi lại bác sĩ hoặc dược sĩ xem thuốc bạn đang dùng có cần bước này không, rồi biến nó thành thói quen gắn liền với mỗi lần xịt.
 
 Nếu bạn muốn dùng báo thức hoặc lời nhắc có sẵn trên điện thoại, bài [Cách đặt lời nhắc uống thuốc trên điện thoại](/blog/cach-dat-loi-nhac-uong-thuoc-tren-dien-thoai/) hướng dẫn từng bước.
 
