@@ -2,6 +2,7 @@
 title: "Viêm gan B mạn tính: vì sao phải uống thuốc đều mỗi ngày, quên liều có sao không?"
 description: "Thuốc kháng virus viêm gan B thường phải dùng lâu dài. Vì sao không nên bỏ liều hay tự ngừng, cách nhớ uống mỗi ngày và khi nào cần đi khám."
 publishDate: 2026-11-10
+updatedDate: 2026-12-23
 keyword: "viêm gan b mạn tính uống thuốc đều đặn quên liều"
 segment: "Người bị viêm gan B mạn tính đang được kê thuốc kháng virus dài hạn"
 feature: "nhac-uong-thuoc"
@@ -39,7 +40,7 @@ Bệnh viện Đa khoa Tâm Anh cho biết thêm, người bị xơ gan hoặc x
 - **Uống quá lâu thành nhàm.** Sau vài năm, việc uống thuốc dễ trở thành phản xạ mơ hồ, đến tối không chắc "sáng nay uống chưa".
 - **Hết thuốc giữa chừng.** Quên lịch tái khám hoặc lĩnh thuốc muộn có thể khiến lịch uống bị đứt vài ngày.
 
-Tâm Anh lưu ý rằng tự ý ngưng thuốc có thể gây nhiều tác động tiêu cực: nếu ngừng sai thời điểm hoặc không được theo dõi sát, virus viêm gan B có thể tái hoạt động và hoạt động mạnh hơn. Vì vậy, bệnh viện khuyến cáo tuyệt đối không tự ý thay đổi liều hoặc ngưng thuốc khi chưa có sự đồng ý của bác sĩ chuyên khoa.
+Tâm Anh lưu ý rằng tự ý ngưng thuốc có thể gây nhiều tác động tiêu cực: nếu ngừng sai thời điểm hoặc không được theo dõi sát, virus viêm gan B có thể tái hoạt động và hoạt động mạnh hơn. Vì vậy, bệnh viện khuyến cáo tuyệt đối không tự ý thay đổi liều hoặc ngưng thuốc khi chưa có sự đồng ý của bác sĩ chuyên khoa. Nguyên tắc "thấy khỏe cũng không tự ngừng" này không riêng với viêm gan B — nhiều bệnh mạn tính khác cần uống thuốc duy trì cũng vậy, như bài [viêm đại tràng mạn tính và thuốc duy trì](/blog/viem-dai-trang-man-tinh-quen-uong-thuoc-duy-tri-co-can-uong-bu-khong/) đã nói.
 
 ## Cách giữ thói quen uống thuốc mỗi ngày
 
