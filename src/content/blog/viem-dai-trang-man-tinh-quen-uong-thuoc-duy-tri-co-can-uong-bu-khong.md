@@ -13,7 +13,7 @@ faqs:
   - question: "Đại tiện đã bình thường trở lại, có thể tự ngừng thuốc duy trì không?"
     answer: "Không nên tự ngừng. Hết triệu chứng không có nghĩa là niêm mạc ruột đã hồi phục hoàn toàn. Việc giảm liều hay ngừng thuốc cần do bác sĩ chuyên khoa tiêu hóa quyết định, dựa trên theo dõi và có thể cần nội soi kiểm tra lại."
   - question: "Dùng thuốc duy trì không đều có ảnh hưởng gì không?"
-    answer: "Có thể làm tăng nguy cơ tái phát. Theo Vinmec, người dùng dưới 80% lượng thuốc 5-ASA được kê trong giai đoạn duy trì có nguy cơ tái phát cao gấp khoảng 5 lần so với người tuân thủ đều đặn."
+    answer: "Có thể làm tăng nguy cơ tái phát. Theo Vinmec, người dùng dưới 80% lượng thuốc duy trì được kê có nguy cơ tái phát cao gấp khoảng 5 lần so với người tuân thủ đều đặn."
   - question: "Viêm đại tràng mạn tính dùng thuốc duy trì có khỏi hẳn không?"
     answer: "Các nguồn y khoa không mô tả đây là bệnh có thể khỏi hẳn bằng thuốc duy trì; mục tiêu điều trị duy trì là giữ bệnh thuyên giảm lâu nhất có thể, hạn chế phải quay lại dùng thuốc liều cao. Tiến triển cụ thể của từng người do bác sĩ điều trị theo dõi và đánh giá."
 sources:
@@ -29,7 +29,7 @@ Quên một liều thuốc duy trì viêm đại tràng mạn tính thường kh
 
 Với viêm đại tràng (viêm ruột) mạn tính, sau giai đoạn điều trị tấn công để kiểm soát đợt bùng phát, bác sĩ thường chuyển sang một loại thuốc duy trì dùng lâu dài. Theo Vinmec và cẩm nang y khoa MSD Manuals, mục tiêu của điều trị duy trì là kéo dài thời gian bệnh thuyên giảm (lui bệnh) nhất có thể, để không phải quay lại dùng các thuốc chống viêm liều cao mỗi khi tái phát.
 
-Tuân thủ đúng lịch thuốc duy trì vì vậy quan trọng không kém giai đoạn điều trị đợt cấp. Vinmec dẫn số liệu đáng chú ý: người dùng dưới 80% lượng thuốc 5-ASA được kê trong giai đoạn duy trì có nguy cơ tái phát cao gấp khoảng 5 lần so với người uống đều đặn. Tái phát ở đây được ghi nhận khi đại tiện nhiều lần hơn hoặc xuất hiện đại tiện ra máu trở lại, và cần nội soi để xác nhận.
+Tuân thủ đúng lịch thuốc duy trì vì vậy quan trọng không kém giai đoạn điều trị đợt cấp. Vinmec dẫn số liệu đáng chú ý: người dùng dưới 80% lượng thuốc duy trì được kê có nguy cơ tái phát cao gấp khoảng 5 lần so với người uống đều đặn. Tái phát ở đây được ghi nhận khi đại tiện nhiều lần hơn hoặc xuất hiện đại tiện ra máu trở lại, và cần nội soi để xác nhận.
 
 ## Quên một liều thì nên làm gì
 
