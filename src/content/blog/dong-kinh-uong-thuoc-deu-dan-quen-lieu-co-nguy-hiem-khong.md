@@ -23,9 +23,10 @@ sources:
     url: "https://www.vinmec.com/vie/bai-viet/luu-y-khi-dung-thuoc-chong-dong-kinh-vi"
   - title: "Sai lầm khi sơ cứu người bệnh động kinh — Bệnh viện Đa khoa Tâm Anh"
     url: "https://tamanhhospital.vn/sai-lam-khi-so-cuu-nguoi-benh-dong-kinh/"
+updatedDate: 2026-12-24
 ---
 
-Có. Thuốc chống động kinh cần uống hằng ngày, đúng và đủ liều theo đơn, vì chỉ một lần bỏ không uống cũng có thể làm lượng thuốc trong cơ thể giảm dưới mức cần thiết và cơn động kinh quay lại. Không tự ngừng hay đổi liều; lỡ quên thì xem tờ hướng dẫn và hỏi dược sĩ, bác sĩ.
+Có. Thuốc chống động kinh cần uống hằng ngày, đúng liều theo đơn, vì chỉ một lần bỏ uống cũng có thể làm lượng thuốc trong cơ thể giảm dưới mức cần thiết và cơn động kinh quay lại. Không tự ngừng hay đổi liều; lỡ quên thì xem tờ hướng dẫn và hỏi dược sĩ, bác sĩ.
 
 ## Vì sao thuốc động kinh phải uống đều mỗi ngày
 
@@ -50,7 +51,7 @@ Không có một quy tắc chung đúng cho mọi loại thuốc chống động
 - Không tự uống gấp đôi hay tự dồn liều theo phỏng đoán.
 - Nếu đã quên nhiều liều hoặc gián đoạn thuốc vài ngày, báo bác sĩ biết.
 
-Bài [Quên uống thuốc 1 lần có sao không?](/blog/quen-uong-thuoc-1-lan-co-sao-khong/) giải thích thêm các nguyên tắc chung khi lỡ liều.
+Bài [Quên uống thuốc 1 lần có sao không?](/blog/quen-uong-thuoc-1-lan-co-sao-khong/) giải thích thêm các nguyên tắc chung khi lỡ liều. Bài [Đau nửa đầu mạn tính: uống thuốc dự phòng đều đặn, quên liều có sao không?](/blog/dau-nua-dau-man-tinh-uong-thuoc-du-phong-deu-dan-quen-lieu-co-sao-khong/) cũng nói về một bệnh mạn tính khác cần uống thuốc dự phòng đều mỗi ngày dù hôm đó không có triệu chứng.
 
 ## Cách giữ thói quen uống thuốc đúng giờ
 
