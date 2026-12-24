@@ -9,7 +9,7 @@ You can delete your Thuốc ơi account and data immediately in the app, or emai
 
 ## In the app — processed immediately
 
-Open **System → Options → Delete account** and confirm. Once the request completes, the app deletes deletable account data on the server and on your device immediately.
+Open **System → Options → Delete account** and confirm. Once the request completes, the app deletes deletable account data on the server, including your profile photo, and on your device immediately.
 
 ## By email — completed within 30 business days
 

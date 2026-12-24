@@ -9,7 +9,7 @@ Bạn có thể xoá tài khoản và dữ liệu Thuốc ơi ngay trong ứng d
 
 ## Trong ứng dụng — xử lý ngay
 
-Mở **Hệ thống → Tuỳ chọn → Xoá tài khoản**, sau đó xác nhận. Ứng dụng sẽ xoá dữ liệu tài khoản trên máy chủ và dữ liệu cục bộ có thể xoá ngay sau khi yêu cầu hoàn tất.
+Mở **Hệ thống → Tuỳ chọn → Xoá tài khoản**, sau đó xác nhận. Ứng dụng sẽ xoá dữ liệu tài khoản trên máy chủ, bao gồm ảnh đại diện của bạn, và dữ liệu cục bộ có thể xoá ngay sau khi yêu cầu hoàn tất.
 
 ## Qua email — hoàn tất trong tối đa 30 ngày làm việc
 
