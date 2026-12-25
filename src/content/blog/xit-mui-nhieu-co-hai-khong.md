@@ -2,6 +2,7 @@
 title: "Xịt mũi nhiều có hại không? Vì sao càng xịt càng nghẹt mũi"
 description: "Dùng thuốc xịt mũi co mạch quá liều hoặc quá lâu có thể gây nghẹt mũi hồi ứng, viêm mũi do thuốc. Dấu hiệu nhận biết, cách xịt đúng và khi nào cần khám."
 publishDate: 2026-11-12
+updatedDate: 2026-12-25
 keyword: "xịt mũi nhiều có hại không"
 segment: "Người hay nghẹt mũi mùa giao mùa, đang dùng thuốc xịt mũi"
 feature: "theo-doi-lieu-trinh"
@@ -57,6 +58,8 @@ Những dấu hiệu này chỉ để bạn biết lúc nào nên đi khám, kh�
 - **Không để đầu vòi chạm vào trong mũi,** đậy nắp sau khi dùng và rửa tay lại.
 - **Không dùng chung lọ xịt** với người khác, kể cả người trong nhà.
 - **Không xì mũi ngay sau khi xịt,** chờ vài phút.
+
+Vì thuốc xịt mũi không uống theo giờ cố định như thuốc viên, nhiều người không đếm được mình đã xịt bao nhiêu lần trong ngày hoặc đã dùng bao nhiêu ngày liền — bài [Thuốc nhỏ mắt, nhỏ mũi, thuốc bôi ngoài da: vì sao dễ quên hơn thuốc uống?](/blog/thuoc-nho-mat-mui-tai-boi-ngoai-da-de-quen-hon-thuoc-uong/) giải thích vì sao nhóm thuốc này dễ bị quên hoặc dùng quá tay, và cách đặt lịch nhắc riêng cho từng loại.
 
 Thuốc xịt mũi chủ yếu giảm triệu chứng, không giải quyết nguyên nhân gây nghẹt mũi. Nghẹt mũi tái đi tái lại mỗi mùa giao mùa cần được khám để tìm nguyên nhân, không nên xịt mãi.
 
