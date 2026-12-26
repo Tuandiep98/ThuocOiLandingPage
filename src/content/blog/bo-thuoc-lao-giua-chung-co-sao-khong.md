@@ -2,6 +2,7 @@
 title: "Bỏ thuốc lao giữa chừng có sao không? Vì sao phải uống đủ cả liệu trình"
 description: "Điều trị lao kéo dài nhiều tháng. Vì sao không nên tự ngừng khi đã đỡ ho, nguy cơ lao kháng thuốc, cách giữ lịch uống mỗi ngày và khi nào cần báo bác sĩ."
 publishDate: 2026-11-13
+updatedDate: 2026-12-26
 keyword: "bỏ thuốc lao giữa chừng có sao không"
 segment: "Người đang điều trị lao theo phác đồ của bác sĩ"
 feature: "theo-doi-lieu-trinh"
@@ -42,7 +43,7 @@ WHO nói rõ: ngừng thuốc sớm hoặc không có chỉ dẫn của nhân vi
 
 ## Vì sao nhiều người bỏ dở
 
-- **Thấy đỡ nhanh.** Sau vài tuần, ho và sốt có thể giảm, người bệnh dễ nghĩ mình đã khỏi. Nhưng theo Tâm Anh, bác sĩ dựa vào kết quả các xét nghiệm theo dõi để kết luận người bệnh đã khỏi hoàn toàn hay chưa, không dựa vào cảm giác.
+- **Thấy đỡ nhanh.** Sau vài tuần, ho và sốt có thể giảm, người bệnh dễ nghĩ mình đã khỏi. Nhưng theo Tâm Anh, bác sĩ dựa vào kết quả các xét nghiệm theo dõi để kết luận người bệnh đã khỏi hoàn toàn hay chưa, không dựa vào cảm giác. Cùng kiểu suy nghĩ "thấy khỏe nên tự ngừng" này cũng là lý do nhiều người [tự ý bỏ thuốc sau khi đặt stent mạch vành](/blog/dat-stent-co-phai-uong-thuoc-suot-doi-khong/) dù bác sĩ chưa cho phép.
 - **Liệu trình dài, dễ nhàm.** Uống thuốc mỗi ngày trong nhiều tháng dễ biến thành việc làm theo quán tính, đến tối không chắc sáng nay đã uống chưa.
 - **Khó chịu khi dùng thuốc.** Một số người gặp buồn nôn, chóng mặt và muốn "nghỉ vài hôm". Đây là lúc cần báo bác sĩ, không phải tự dừng.
 - **Gián đoạn vì lịch sinh hoạt.** Đi làm xa, về quê, hết thuốc trước ngày tái khám đều có thể làm đứt lịch vài ngày.
