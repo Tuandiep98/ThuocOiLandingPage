@@ -2,6 +2,7 @@
 title: "Đặt stent có phải uống thuốc suốt đời không? Vì sao không được tự ngưng"
 description: "Sau đặt stent mạch vành, người bệnh thường phải dùng thuốc lâu dài. Vì sao không tự ngưng khi đã khỏe, cách giữ lịch uống mỗi ngày và khi nào cần đi khám ngay."
 publishDate: 2026-11-14
+updatedDate: 2026-12-27
 keyword: "đặt stent có phải uống thuốc suốt đời không"
 segment: "Người đã đặt stent mạch vành và người thân đang chăm sóc"
 feature: "nhac-uong-thuoc"
@@ -33,7 +34,7 @@ Sau khi đặt stent mạch vành, người bệnh thường phải uống thu�
 
 Stent là một khung nhỏ giữ cho đoạn động mạch vành bị hẹp được mở ra. Nó xử lý chỗ hẹp đó, nhưng không làm mất bệnh mạch vành, cũng không làm hết mỡ máu cao, huyết áp cao hay thói quen hút thuốc — những yếu tố đã gây hẹp mạch ngay từ đầu.
 
-Theo Bệnh viện Đa khoa Tâm Anh, sau đặt stent người bệnh thường được kê thuốc chống kết tập tiểu cầu để ngăn huyết khối (cục máu đông) hình thành trong stent. Một bác sĩ tim mạch của bệnh viện cũng nhấn mạnh việc tuân thủ các thuốc chống kết tập tiểu cầu, thuốc hạ mỡ máu và thuốc huyết áp theo chỉ dẫn. Trả lời một người bệnh đã đặt hai stent, bác sĩ Tâm Anh cho biết người bệnh phải uống thuốc hằng ngày và suốt đời.
+Theo Bệnh viện Đa khoa Tâm Anh, sau đặt stent người bệnh thường được kê thuốc chống kết tập tiểu cầu để ngăn huyết khối (cục máu đông) hình thành trong stent. Một bác sĩ tim mạch của bệnh viện cũng nhấn mạnh việc tuân thủ các thuốc chống kết tập tiểu cầu, thuốc hạ [mỡ máu](/blog/mo-mau-cao-co-phai-uong-thuoc-suot-doi-khong/) và thuốc [huyết áp](/blog/tang-huyet-ap-co-phai-uong-thuoc-suot-doi-khong/) theo chỉ dẫn. Trả lời một người bệnh đã đặt hai stent, bác sĩ Tâm Anh cho biết người bệnh phải uống thuốc hằng ngày và suốt đời.
 
 Mỗi người được kê loại thuốc và thời gian dùng khác nhau, tùy tình trạng bệnh và các bệnh đi kèm. Có thuốc chỉ dùng trong một giai đoạn, có thuốc dùng lâu dài. Bạn không cần tự nhớ quy tắc chung nào — chỉ cần biết rõ đơn của mình gồm những thuốc gì và hỏi bác sĩ thuốc nào dùng đến khi nào.
 
