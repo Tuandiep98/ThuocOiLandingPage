@@ -2,6 +2,7 @@
 title: "Mua thuốc kê đơn qua mạng, sàn thương mại điện tử có hợp pháp không?"
 description: "Theo Luật Dược sửa đổi, thương mại điện tử chỉ được bán thuốc không kê đơn. Thuốc kê đơn chưa được phép bán online, trừ trường hợp cách ly y tế do dịch nhóm A."
 publishDate: 2026-11-15
+updatedDate: 2026-12-28
 keyword: "mua thuốc kê đơn qua mạng có hợp pháp không"
 segment: "Người thấy thuốc kê đơn được rao bán trên mạng xã hội, sàn thương mại điện tử hoặc ứng dụng giao hàng, chưa rõ mua như vậy có đúng quy định không"
 feature: "quet-don-thuoc-ai"
@@ -41,7 +42,7 @@ Mua thuốc kê đơn không rõ nguồn gốc, không qua sự kiểm tra của
 
 ## Vậy nên mua thuốc kê đơn ở đâu
 
-Mua trực tiếp tại nhà thuốc có dược sĩ, xuất trình đơn thuốc hợp lệ — bản giấy hoặc đơn điện tử. Nên mang gì, nhà thuốc sẽ kiểm tra những gì và xử lý đơn ra sao, xem thêm bài [mua thuốc kê đơn ở nhà thuốc có cần mang theo đơn không](/blog/mua-thuoc-ke-don-o-nha-thuoc-co-can-mang-theo-don-khong/).
+Mua trực tiếp tại nhà thuốc có dược sĩ, xuất trình đơn thuốc hợp lệ — bản giấy hoặc [đơn thuốc điện tử](/blog/don-thuoc-dien-tu-la-gi/). Nên mang gì, nhà thuốc sẽ kiểm tra những gì và xử lý đơn ra sao, xem thêm bài [mua thuốc kê đơn ở nhà thuốc có cần mang theo đơn không](/blog/mua-thuoc-ke-don-o-nha-thuoc-co-can-mang-theo-don-khong/).
 
 Nếu không thể đến trực tiếp nhà thuốc quen, hãy hỏi nơi đã khám bệnh để được tư vấn nhà thuốc uy tín gần nơi bạn ở, thay vì tìm mua trên mạng cho nhanh.
 
