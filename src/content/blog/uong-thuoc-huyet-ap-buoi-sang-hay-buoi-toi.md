@@ -2,6 +2,7 @@
 title: "Uống thuốc huyết áp buổi sáng hay buổi tối thì tốt hơn?"
 description: "Nghiên cứu lớn chưa thấy uống thuốc huyết áp buổi sáng hay tối khác nhau về biến cố tim mạch. Điều quan trọng là uống đều một giờ cố định theo chỉ định bác sĩ."
 publishDate: 2026-11-17
+updatedDate: 2026-12-30
 keyword: "uống thuốc huyết áp buổi sáng hay buổi tối"
 segment: "Người đang điều trị tăng huyết áp, nghe nhiều ý kiến trái ngược về giờ uống thuốc và băn khoăn không biết giờ mình đang uống đã đúng chưa"
 feature: "nhac-uong-thuoc"
@@ -30,7 +31,7 @@ Với phần lớn người bệnh, chưa có bằng chứng rằng uống thu�
 
 Uống buổi sáng là thói quen phổ biến nhất: nhiều thuốc huyết áp hiện nay được kê ngày một lần, và buổi sáng là lúc dễ gắn với sinh hoạt cố định như đánh răng hay ăn sáng. Tuy vậy, theo bài tổng hợp của Bệnh viện Vinmec, không có thử nghiệm nào đưa ra khuyến cáo rằng mọi người bệnh đều phải uống vào buổi sáng.
 
-Nói cách khác, giờ uống trong đơn của bạn thường là lựa chọn của bác sĩ dựa trên loại thuốc, số lần uống trong ngày, các thuốc khác bạn đang dùng và nhịp sinh hoạt của bạn — không phải một quy tắc chung áp cho tất cả.
+Nói cách khác, giờ uống trong đơn của bạn thường là lựa chọn của bác sĩ dựa trên loại thuốc, số lần uống trong ngày, các thuốc khác bạn đang dùng và nhịp sinh hoạt của bạn — không phải một quy tắc chung áp cho tất cả. Điều này cũng đúng với câu hỏi [tăng huyết áp có phải uống thuốc suốt đời không](/blog/tang-huyet-ap-co-phai-uong-thuoc-suot-doi-khong/): thời điểm uống và thời gian điều trị đều do bác sĩ quyết định theo từng người, không có một đáp án chung.
 
 ## Nghiên cứu nói gì về uống thuốc huyết áp buổi tối
 
@@ -69,3 +70,5 @@ Khi đã có giờ uống rõ ràng, [Thuốc ơi nhắc uống thuốc](/tinh-n
 - Thấy chóng mặt, mệt hoặc khó chịu khác thường sau khi uống thuốc.
 - Quên một liều và không chắc nên làm gì tiếp — xem tờ hướng dẫn sử dụng và hỏi dược sĩ, bác sĩ thay vì tự quyết định.
 - Đo huyết áp tại nhà thấy chỉ số cao bất thường kèm đau đầu dữ dội, đau ngực, khó thở, nhìn mờ, lú lẫn hoặc tim đập bất thường — WHO khuyên cần đi khám ngay; gọi cấp cứu 115 nếu triệu chứng nặng.
+
+Nếu bạn đang theo dõi huyết áp tại nhà để biết thuốc có đang hiệu quả hay không, xem thêm bài [huyết áp đã ổn định có cần đo huyết áp mỗi ngày không](/blog/huyet-ap-da-on-dinh-co-can-do-huyet-ap-moi-ngay-khong/) để biết nên đo bao lâu một lần.
