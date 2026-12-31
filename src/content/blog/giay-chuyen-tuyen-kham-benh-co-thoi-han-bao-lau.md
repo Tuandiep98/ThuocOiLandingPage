@@ -2,6 +2,7 @@
 title: "Giấy chuyển tuyến khám bệnh BHYT có thời hạn bao lâu?"
 description: "Từ 2025, giấy chuyển tuyến BHYT thường có giá trị 10 ngày làm việc; bệnh mạn tính trong danh mục được dùng 1 năm. Cách tính hạn, khi nào cần giấy hẹn khám lại."
 publishDate: 2026-11-18
+updatedDate: 2026-12-31
 keyword: "giấy chuyển tuyến khám bệnh có thời hạn bao lâu"
 segment: "Người khám bệnh bảo hiểm y tế vừa được chuyển lên bệnh viện cấp trên, chưa rõ giấy chuyển tuyến còn dùng được đến khi nào"
 feature: "theo-doi-lieu-trinh"
@@ -16,6 +17,8 @@ faqs:
     answer: "Với phiếu chuyển có giá trị 1 năm, nếu hết hạn mà người bệnh vẫn đang trong lần khám, chữa bệnh và cần tiếp tục điều trị tại cơ sở đó, phiếu được dùng đến hết đợt điều trị. Với các trường hợp khác, hãy hỏi bộ phận tiếp đón hoặc bộ phận BHYT của bệnh viện trước khi phiếu hết hạn."
   - question: "Giấy hẹn khám lại dùng được mấy lần?"
     answer: "Theo Thông tư 01/2025/TT-BYT, mỗi phiếu hẹn khám lại chỉ dùng một lần. Nếu không đến được đúng ngày hẹn, người bệnh cần liên hệ bác sĩ điều trị hoặc cơ sở khám bệnh để đặt lịch hẹn khác."
+  - question: "Giấy chuyển viện có giá trị 1 năm cấp trong năm 2026 có cần xin cấp lại khi sang năm 2027 không?"
+    answer: "Không cần, nếu vẫn còn trong hạn 1 năm kể từ ngày ký. Phiếu chuyển thuộc diện 1 năm chỉ hết hạn đúng 1 năm sau ngày ký, không phải hết hạn vào 31/12 của năm cấp — ví dụ phiếu ký ngày 1/10/2026 dùng được đến hết 1/10/2027. Người bệnh chỉ cần xin cấp lại khi đã dùng đủ 12 tháng hoặc đợt điều trị đã kết thúc."
 sources:
   - title: "Thông tư 01/2025/TT-BYT quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế — Cổng thông tin điện tử Chính phủ"
     url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/01-byt.pdf"
@@ -23,6 +26,10 @@ sources:
     url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/06-byt.pdf"
   - title: "Bộ Y tế hướng dẫn thực hiện quy định về giấy chuyển tuyến, giấy hẹn khám lại — Báo điện tử Chính phủ"
     url: "https://baochinhphu.vn/bo-y-te-huong-dan-thuc-hien-quy-dinh-ve-giay-chuyen-tuyen-giay-hen-kham-lai-102250115105914411.htm"
+  - title: "Sắp hết năm, người bệnh bảo hiểm y tế có phải xin lại giấy chuyển viện 1 năm/lần? — Tuổi Trẻ"
+    url: "https://tuoitre.vn/sap-het-nam-nguoi-benh-bao-hiem-y-te-co-phai-xin-lai-giay-chuyen-vien-1-nam-lan-100261227161534804.htm"
+  - title: "Giấy chuyển viện BHYT năm 2027: ai được dùng tiếp, ai phải xin cấp lại — VietNamNet"
+    url: "https://vietnamnet.vn/giay-chuyen-vien-bhyt-nam-2027-ai-duoc-dung-tiep-ai-phai-xin-cap-lai-2589256.html"
 ---
 
 Theo Thông tư 01/2025/TT-BYT, giấy chuyển tuyến BHYT (nay gọi là phiếu chuyển cơ sở khám bệnh, chữa bệnh) có giá trị 10 ngày làm việc kể từ ngày ký. Người mắc bệnh thuộc danh mục Phụ lục III được dùng phiếu 1 năm; hết hạn khi vẫn đang điều trị thì dùng đến hết đợt điều trị.
@@ -42,7 +49,7 @@ Danh mục ở Phụ lục III chủ yếu gồm các bệnh mạn tính, cần 
 
 ## Quy định "hết ngày 31/12" không còn áp dụng
 
-Nhiều bài viết cũ vẫn ghi giấy chuyển tuyến dùng đến hết ngày 31/12 của năm cấp. Đó là quy định của Thông tư 40/2015/TT-BYT, đã bị bãi bỏ từ ngày Thông tư 01/2025/TT-BYT có hiệu lực (1/1/2025).
+Nhiều bài viết cũ vẫn ghi giấy chuyển tuyến dùng đến hết ngày 31/12 của năm cấp. Đó là quy định của Thông tư 40/2015/TT-BYT, đã bị bãi bỏ từ ngày Thông tư 01/2025/TT-BYT có hiệu lực (1/1/2025). Vì vậy, người mắc một trong các bệnh, nhóm bệnh thuộc Phụ lục III được cấp phiếu chuyển trong năm 2026 vẫn dùng tiếp sang năm 2027 nếu chưa đủ 1 năm kể từ ngày ký — không phải cứ sang năm mới là phiếu hết hiệu lực.
 
 Theo hướng dẫn của Bộ Y tế đăng trên Báo điện tử Chính phủ, giấy chuyển tuyến cấp trước năm 2025 vẫn được dùng đến hết thời hạn theo quy định mới; giấy theo năm dương lịch hết hạn từ 1/1/2025 mà người bệnh còn đang điều trị thì được dùng đến hết đợt điều trị, không phải quay lại nơi chuyển đi để xin giấy mới.
 
