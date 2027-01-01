@@ -36,9 +36,9 @@ Vì vậy, nếu chỉ cần tái khám định kỳ hoặc lấy thêm thuốc 
 
 ## Vì sao bệnh viện vẫn phải trực Tết
 
-Theo quy định pháp luật về khám chữa bệnh, cơ sở có giường nội trú và cơ sở cấp cứu ngoại viện phải tổ chức trực khám, chữa bệnh liên tục theo thời gian hoạt động ghi trong giấy phép, kể cả ngày lễ, Tết, để kịp thời cấp cứu người bệnh.
+Đây không phải là tình huống tạm thời chỉ dành riêng cho một kỳ nghỉ — duy trì trực cấp cứu liên tục kể cả ngày lễ, Tết là yêu cầu thường xuyên với cơ sở khám chữa bệnh, và được nhắc lại cụ thể cho từng dịp nghỉ lớn trong năm.
 
-Thực tế áp dụng nguyên tắc này cho dịp nghỉ Tết Dương lịch 2027 (1–3/1/2027): Bộ Y tế đã yêu cầu các bệnh viện trên cả nước bố trí đủ nhân lực, thuốc, vật tư và phương tiện để bảo đảm trực cấp cứu 24/7 trong suốt kỳ nghỉ, tổ chức trực theo bốn cấp (lãnh đạo, chuyên môn, hành chính - hậu cần, bảo vệ - tự vệ), và không được từ chối hay xử trí chậm trễ bất kỳ trường hợp cấp cứu nào. Với người bệnh đến không đúng chuyên khoa của cơ sở, nhân viên y tế phải sơ cứu, ổn định tình trạng và giải thích đầy đủ trước khi chuyển sang nơi khác. Nguyên tắc trực liên tục kể cả ngày lễ, Tết áp dụng chung cho mọi dịp nghỉ dài trong năm, không chỉ riêng Tết Dương lịch.
+Với dịp nghỉ Tết Dương lịch 2027 (1–3/1/2027) đang diễn ra, Bộ Y tế đã yêu cầu các bệnh viện trên cả nước bố trí đủ nhân lực, thuốc, vật tư và phương tiện để bảo đảm trực cấp cứu 24/7 trong suốt kỳ nghỉ, tổ chức trực theo bốn cấp (lãnh đạo, chuyên môn, hành chính - hậu cần, bảo vệ - tự vệ), và không được từ chối hay xử trí chậm trễ bất kỳ trường hợp cấp cứu nào. Với người bệnh đến không đúng chuyên khoa của cơ sở, nhân viên y tế phải sơ cứu, ổn định tình trạng và giải thích đầy đủ trước khi chuyển sang nơi khác.
 
 ## Cách biết bệnh viện định đến có mở không
 
