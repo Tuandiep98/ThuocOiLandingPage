@@ -2,6 +2,7 @@
 title: "Mất sổ khám bệnh giấy phải làm sao?"
 description: "Mất sổ khám bệnh (sổ y bạ) không có nghĩa là mất hồ sơ: lịch hẹn và bệnh án do bệnh viện lưu. Cần báo ai, mang gì khi tái khám và cách giữ giấy tờ lần sau."
 publishDate: 2026-11-19
+updatedDate: 2027-01-01
 keyword: "mất sổ khám bệnh giấy phải làm sao"
 segment: "Người đang khám định kỳ vừa làm mất cuốn sổ khám bệnh giấy (sổ y bạ kẹp toa thuốc, kết quả xét nghiệm), lo không tái khám hay lĩnh thuốc được"
 feature: "theo-doi-lieu-trinh"
@@ -25,7 +26,7 @@ sources:
     url: "https://chinhsachonline.chinhphu.vn/ba-cach-di-kham-benh-khong-can-mang-theo-the-bhyt-69663.htm"
 ---
 
-Mất sổ khám bệnh giấy thường không làm mất hồ sơ khám của bạn: bệnh án, đơn thuốc và lịch hẹn do bệnh viện lưu, nhiều nơi đã lưu điện tử. Hãy báo quầy tiếp đón hoặc bác sĩ điều trị trước buổi tái khám, mang thẻ BHYT, đơn thuốc và kết quả cũ còn giữ, rồi hỏi nơi đó có cần làm sổ mới không.
+Mất sổ khám bệnh giấy thường không làm mất hồ sơ: bệnh án, đơn thuốc và lịch hẹn do bệnh viện lưu, nhiều nơi đã lưu điện tử. Hãy báo quầy tiếp đón hoặc bác sĩ điều trị trước buổi tái khám, mang thẻ BHYT, đơn thuốc, kết quả cũ còn giữ và hỏi có cần làm sổ mới không.
 
 ## Sổ khám bệnh giấy dùng để làm gì
 
@@ -33,7 +34,7 @@ Sổ khám bệnh (nhiều người gọi là sổ y bạ) là cuốn sổ nhỏ
 
 Các quy định về thủ tục khám BHYT và hẹn khám lại hiện hành (Thông tư 01/2025/TT-BYT) nói đến **thẻ BHYT, phiếu hẹn khám lại, đơn thuốc, giấy ra viện**, không nhắc tới sổ khám bệnh. Việc có dùng sổ giấy hay không, phát sổ thế nào, là do từng cơ sở y tế tự sắp xếp.
 
-Bên cạnh đó, theo Thông tư 13/2025/TT-BYT (Báo điện tử Chính phủ đưa tin), các bệnh viện phải hoàn thành triển khai hồ sơ bệnh án điện tử chậm nhất ngày 30/9/2025, và các cơ sở khám chữa bệnh khác chậm nhất ngày 31/12/2026. Khi bệnh viện đã lưu hồ sơ điện tử, thông tin các lần khám nằm trong hệ thống của bệnh viện, không phụ thuộc cuốn sổ bạn cầm.
+Bên cạnh đó, theo Thông tư 13/2025/TT-BYT (Báo điện tử Chính phủ đưa tin), các bệnh viện phải hoàn thành triển khai hồ sơ bệnh án điện tử chậm nhất ngày 30/9/2025, và các cơ sở khám chữa bệnh khác chậm nhất ngày 31/12/2026. Khi bệnh viện đã lưu hồ sơ điện tử, thông tin các lần khám nằm trong hệ thống của bệnh viện, không phụ thuộc cuốn sổ bạn cầm — tương tự cách đơn thuốc điện tử được lưu trên hệ thống thay vì chỉ ghi trên giấy, xem thêm [đơn thuốc điện tử là gì](/blog/don-thuoc-dien-tu-la-gi/).
 
 ## Việc cần làm ngay khi phát hiện mất sổ
 
