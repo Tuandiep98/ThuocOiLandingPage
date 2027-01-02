@@ -2,6 +2,7 @@
 title: "Thuốc loãng xương phải dùng bao lâu? Vì sao không nên tự ngưng dù không thấy gì"
 description: "Điều trị loãng xương thường kéo dài 3–5 năm, có người lâu hơn. Vì sao khó duy trì khi không thấy triệu chứng, cách giữ lịch thuốc và khi nào cần hỏi bác sĩ."
 publishDate: 2026-11-20
+updatedDate: 2027-01-02
 keyword: "thuốc loãng xương uống bao lâu"
 segment: "Người đang điều trị loãng xương và người thân chăm sóc"
 feature: "theo-doi-lieu-trinh"
@@ -55,7 +56,7 @@ WHO cũng nhấn mạnh phòng ngừa gãy xương lần sau (phòng ngừa th�
 - **Đọc kỹ tờ hướng dẫn trước liều đầu tiên.** Vinmec lưu ý thuốc chống loãng xương cần dùng theo chỉ định của bác sĩ và người bệnh phải đọc kỹ hướng dẫn sử dụng. Một số thuốc có yêu cầu riêng về thời điểm và cách uống; nếu chỗ nào chưa rõ, hỏi dược sĩ ngay khi nhận thuốc.
 - **Ghi rõ lịch của từng thuốc** — thuốc chính và các thuốc bổ sung bác sĩ kê kèm (nếu có) — kể cả ngày nào dùng nếu thuốc không uống hằng ngày.
 - **Gắn liều với một mốc cố định** trong ngày hoặc trong tuần, và đánh dấu ngay sau khi dùng để khỏi băn khoăn "đã uống chưa".
-- **Mua hoặc lĩnh thuốc trước khi hết vài ngày,** nhất là trước dịp đi xa hoặc nghỉ lễ dài.
+- **Mua hoặc lĩnh thuốc trước khi hết vài ngày,** nhất là trước dịp đi xa hoặc nghỉ lễ dài — xem thêm bài [chuẩn bị thuốc trước khi về quê ăn Tết](/blog/chuan-bi-thuoc-khi-ve-que-an-tet/).
 - **Giữ lịch tái khám và đo mật độ xương.** Mang theo danh sách thuốc và câu hỏi của bạn; xem thêm bài [chuẩn bị trước khi tái khám](/blog/chuan-bi-truoc-tai-kham-doc-dung-don-thuoc-moi/).
 - **Chăm sóc phần ngoài thuốc.** Vinmec khuyên tập thể dục thường xuyên và hạn chế hút thuốc, uống rượu vì có thể làm giảm hấp thu canxi. Tâm Anh gợi ý giảm nguy cơ té ngã trong nhà: đủ ánh sáng, lắp tay vịn ở cầu thang và nhà tắm, giữ sàn khô ráo, gọn gàng.
 
